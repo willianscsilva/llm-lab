@@ -1,5 +1,7 @@
 # Experimento 003 · Etapa 0
 
+A [revisão do PR #2](REVIEW.md) documenta o adaptador de manifestos e a auditoria do vocabulário e da composição temática.
+
 Preparação de corpus de caracteres em português. Os textos brutos, o cache e os documentos processados ficam em `local/`, ignorado pelo Git. Os manifestos apontam para documentos únicos por ID e SHA-256. Nenhum checkpoint ou código de treinamento é modificado pela preparação.
 
 ## Reprodução
