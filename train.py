@@ -8,11 +8,12 @@ import torch
 from torch.nn import functional as F
 
 from corpus import Partition, read_documents
+from corpus_manifest import load_manifest
 from generate import Vocabulary, generate, load_checkpoint
 from model import CausalTransformer, Config
 
 
-FINGERPRINT_KEYS = {"corpus": "corpus_sha256", "documents": "document_sha256"}
+FINGERPRINT_KEYS = {"corpus": "corpus_sha256", "documents": "document_sha256", "manifest": "manifest_sha256"}
 
 
 def validate_fingerprint(saved, data_mode, digest):
@@ -57,12 +58,16 @@ def main():
     inputs = parser.add_mutually_exclusive_group()
     inputs.add_argument("--corpus", type=Path, default=Path(__file__).with_name("data") / "corpus.txt")
     inputs.add_argument("--documents", type=Path, help="Diretório com train/ e validation/")
-    parser.add_argument("--checkpoint", type=Path, default=Path("checkpoints/latest.pt"))
+    inputs.add_argument("--manifest", type=Path, help="Manifesto Corpus Lab com vocabulário fixo")
+    parser.add_argument("--checkpoint", type=Path)
     parser.add_argument("--resume", type=Path)
     parser.add_argument("--eval-interval", type=int)
     parser.add_argument("--save-interval", type=int)
     parser.add_argument("--keep-checkpoints", action="store_true", help="Guardar também um arquivo por passo salvo")
     args = parser.parse_args()
+    if args.checkpoint is None:
+        args.checkpoint = (Path("checkpoints/experiment-003") / (args.manifest.stem + ".pt")
+                           if args.manifest else Path("checkpoints/latest.pt"))
     smoke = args.preset == "smoke"
     final_step = args.steps if args.steps is not None else (3 if smoke else 1000)
     batch_size, interval = (2, 1) if smoke else (8, 50)
@@ -85,7 +90,11 @@ def main():
     train_rng = torch.Generator().manual_seed(seed)
     context = saved["config"]["context"] if saved else Config(0).context
     try:
-        if args.documents:
+        fixed_characters = None
+        if args.manifest:
+            data_mode = "manifest"
+            train_docs, val_docs, fixed_characters, digest = load_manifest(args.manifest, context)
+        elif args.documents:
             data_mode = "documents"
             train_docs, val_docs, digest = read_documents(args.documents, context)
         else:
@@ -96,11 +105,16 @@ def main():
             digest = sha256(text.encode("utf-8")).hexdigest()
         if saved:
             validate_fingerprint(saved, data_mode, digest)
-    except (OSError, ValueError) as error:
+            if fixed_characters is not None and (saved["vocabulary"] != fixed_characters
+                                                  or saved["config"]["vocab_size"] != len(fixed_characters)):
+                raise ValueError("Vocabulário do checkpoint incompatível com o manifesto.")
+    except (OSError, ValueError, KeyError, TypeError) as error:
         parser.error(str(error))
     if any(len(doc) <= context for doc in train_docs + val_docs):
         parser.error("Cada documento ou partição deve conter pelo menos contexto + 1 caracteres.")
-    characters = saved["vocabulary"] if saved else ["�", *sorted(set("".join(train_docs)) - {"�"})]
+    characters = fixed_characters
+    if characters is None:
+        characters = saved["vocabulary"] if saved else ["�", *sorted(set("".join(train_docs)) - {"�"})]
     vocabulary = Vocabulary(characters)
     config = Config(**saved["config"]) if saved else Config(len(characters))
     train_data = Partition(train_docs, vocabulary, context)
@@ -122,7 +136,7 @@ def main():
         print(f"{name} | documentos={len(docs)} | caracteres={size} | "
               f"desconhecidos={unknown}/{size} ({unknown / size:.4%}) | janelas={partition.size}", flush=True)
     prompt = "A manhã"
-    if not args.documents:
+    if data_mode == "corpus":
         print(f"Antes: {generate(model, vocabulary, prompt, 40, seed)!r}", flush=True)
     args.checkpoint.parent.mkdir(parents=True, exist_ok=True)
     first_step = step + 1 if saved else 0
@@ -161,7 +175,7 @@ def main():
                 save_checkpoint(snapshot, state)
             if step:
                 save_checkpoint(args.checkpoint, state)
-    if not args.documents:
+    if data_mode == "corpus":
         print(f"Depois: {generate(model, vocabulary, prompt, 40, seed)!r}", flush=True)
     print(f"Checkpoint: {args.checkpoint} | tempo total={perf_counter() - started:.2f}s")
 
