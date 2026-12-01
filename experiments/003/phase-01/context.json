@@ -1,0 +1,4066 @@
+{
+  "0": {
+    "pairs": {
+      "historical": [
+        {
+          "prompts": [
+            "O homem",
+            "Na cidade"
+          ],
+          "jensen_shannon_nats": 0.07373885894602336
+        },
+        {
+          "prompts": [
+            "O homem",
+            "A mulher"
+          ],
+          "jensen_shannon_nats": 0.05666282644751222
+        },
+        {
+          "prompts": [
+            "A manhã",
+            "A noite"
+          ],
+          "jensen_shannon_nats": 0.04017224883031851
+        }
+      ],
+      "matched": [
+        {
+          "prompts": [
+            "O menino estava com",
+            "O médico estava com"
+          ],
+          "suffix": " estava com",
+          "suffix_length": 11,
+          "jensen_shannon_nats": 0.00014163865140601515
+        },
+        {
+          "prompts": [
+            "Na floresta havia um",
+            "Na montanha havia um"
+          ],
+          "suffix": " havia um",
+          "suffix_length": 9,
+          "jensen_shannon_nats": 0.00035375811957190297
+        },
+        {
+          "prompts": [
+            "O soldado pegou a",
+            "Um pintor pegou a"
+          ],
+          "suffix": " pegou a",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.0010638596668079282
+        },
+        {
+          "prompts": [
+            "Ela estava muito",
+            "Ele estava muito"
+          ],
+          "suffix": " estava muito",
+          "suffix_length": 13,
+          "jensen_shannon_nats": 6.817286059631881e-05
+        }
+      ],
+      "distance": [
+        {
+          "target_length": 8,
+          "prompts": [
+            "O menino passou ",
+            "O médico passou "
+          ],
+          "suffix": " passou ",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.0003383608142460258
+        },
+        {
+          "target_length": 8,
+          "prompts": [
+            "O soldado passou ",
+            "Um pintor passou "
+          ],
+          "suffix": " passou ",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.0009068323620296748
+        },
+        {
+          "target_length": 8,
+          "prompts": [
+            "Ela passou ",
+            "Ele passou "
+          ],
+          "suffix": " passou ",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.00016677103337269222
+        },
+        {
+          "target_length": 16,
+          "prompts": [
+            "O menino chegou em casa ",
+            "O médico chegou em casa "
+          ],
+          "suffix": " chegou em casa ",
+          "suffix_length": 16,
+          "jensen_shannon_nats": 0.0001485244404956702
+        },
+        {
+          "target_length": 16,
+          "prompts": [
+            "O soldado chegou em casa ",
+            "Um pintor chegou em casa "
+          ],
+          "suffix": " chegou em casa ",
+          "suffix_length": 16,
+          "jensen_shannon_nats": 0.000305221080156825
+        },
+        {
+          "target_length": 16,
+          "prompts": [
+            "Ela chegou em casa ",
+            "Ele chegou em casa "
+          ],
+          "suffix": " chegou em casa ",
+          "suffix_length": 16,
+          "jensen_shannon_nats": 9.707664404065954e-05
+        },
+        {
+          "target_length": 32,
+          "prompts": [
+            "O menino entrou na sala e ficou em pé ",
+            "O médico entrou na sala e ficou em pé "
+          ],
+          "suffix": " entrou na sala e ficou em pé ",
+          "suffix_length": 30,
+          "jensen_shannon_nats": 8.992113138764758e-05
+        },
+        {
+          "target_length": 32,
+          "prompts": [
+            "O soldado entrou na sala e ficou em pé ",
+            "Um pintor entrou na sala e ficou em pé "
+          ],
+          "suffix": " entrou na sala e ficou em pé ",
+          "suffix_length": 30,
+          "jensen_shannon_nats": 0.00018909303644355546
+        },
+        {
+          "target_length": 32,
+          "prompts": [
+            "Ela entrou na sala e ficou em pé ",
+            "Ele entrou na sala e ficou em pé "
+          ],
+          "suffix": " entrou na sala e ficou em pé ",
+          "suffix_length": 30,
+          "jensen_shannon_nats": 2.977864209599733e-05
+        },
+        {
+          "target_length": 64,
+          "prompts": [
+            "O menino voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+            "O médico voltou para casa, abriu a porta da sala e encontrou sobre a mesa "
+          ],
+          "suffix": " voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+          "suffix_length": 66,
+          "jensen_shannon_nats": 2.0900469406342592e-05
+        },
+        {
+          "target_length": 64,
+          "prompts": [
+            "O soldado voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+            "Um pintor voltou para casa, abriu a porta da sala e encontrou sobre a mesa "
+          ],
+          "suffix": " voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+          "suffix_length": 66,
+          "jensen_shannon_nats": 5.9443605363763003e-05
+        },
+        {
+          "target_length": 64,
+          "prompts": [
+            "Ela voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+            "Ele voltou para casa, abriu a porta da sala e encontrou sobre a mesa "
+          ],
+          "suffix": " voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+          "suffix_length": 66,
+          "jensen_shannon_nats": 6.690757801035915e-06
+        },
+        {
+          "target_length": 96,
+          "prompts": [
+            "O menino acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+            "O médico acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar "
+          ],
+          "suffix": " acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+          "suffix_length": 94,
+          "jensen_shannon_nats": 1.3603206828890764e-05
+        },
+        {
+          "target_length": 96,
+          "prompts": [
+            "O soldado acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+            "Um pintor acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar "
+          ],
+          "suffix": " acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+          "suffix_length": 94,
+          "jensen_shannon_nats": 3.8961134637371966e-05
+        },
+        {
+          "target_length": 96,
+          "prompts": [
+            "Ela acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+            "Ele acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar "
+          ],
+          "suffix": " acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+          "suffix_length": 94,
+          "jensen_shannon_nats": 4.778831665790779e-06
+        }
+      ]
+    },
+    "top_10": {
+      "O homem": [
+        {
+          "character": "j",
+          "probability": 0.03325402802487499
+        },
+        {
+          "character": "U",
+          "probability": 0.027926096026096553
+        },
+        {
+          "character": "6",
+          "probability": 0.026360405821530694
+        },
+        {
+          "character": "R",
+          "probability": 0.025244965002977963
+        },
+        {
+          "character": "Z",
+          "probability": 0.02271828844687763
+        },
+        {
+          "character": "]",
+          "probability": 0.02138101671649383
+        },
+        {
+          "character": "0",
+          "probability": 0.0187223838933932
+        },
+        {
+          "character": "H",
+          "probability": 0.017751403927280373
+        },
+        {
+          "character": " ",
+          "probability": 0.017321958361250816
+        },
+        {
+          "character": "n",
+          "probability": 0.01693889767311315
+        }
+      ],
+      "Na cidade": [
+        {
+          "character": "z",
+          "probability": 0.03712862503549029
+        },
+        {
+          "character": "s",
+          "probability": 0.025643139134464886
+        },
+        {
+          "character": "_",
+          "probability": 0.024294649179413846
+        },
+        {
+          "character": "w",
+          "probability": 0.024010013635614395
+        },
+        {
+          "character": "*",
+          "probability": 0.023431395791946075
+        },
+        {
+          "character": "J",
+          "probability": 0.022840385726542515
+        },
+        {
+          "character": "N",
+          "probability": 0.02134497770612456
+        },
+        {
+          "character": "Õ",
+          "probability": 0.021273549411186043
+        },
+        {
+          "character": "U",
+          "probability": 0.019392521629887055
+        },
+        {
+          "character": "(",
+          "probability": 0.018085588116790997
+        }
+      ],
+      "A mulher": [
+        {
+          "character": "»",
+          "probability": 0.038190397132941936
+        },
+        {
+          "character": "Z",
+          "probability": 0.028256846665236396
+        },
+        {
+          "character": "0",
+          "probability": 0.024147756566085116
+        },
+        {
+          "character": "5",
+          "probability": 0.021601535740477743
+        },
+        {
+          "character": "Õ",
+          "probability": 0.02072467083571334
+        },
+        {
+          "character": "ê",
+          "probability": 0.020331232075933462
+        },
+        {
+          "character": "7",
+          "probability": 0.020091890517961373
+        },
+        {
+          "character": "]",
+          "probability": 0.01798189769862012
+        },
+        {
+          "character": "'",
+          "probability": 0.01768718172125142
+        },
+        {
+          "character": "L",
+          "probability": 0.01764276454863568
+        }
+      ],
+      "A manhã": [
+        {
+          "character": "Z",
+          "probability": 0.030509077525699466
+        },
+        {
+          "character": "d",
+          "probability": 0.02233458431420068
+        },
+        {
+          "character": "Q",
+          "probability": 0.019811298151961795
+        },
+        {
+          "character": "1",
+          "probability": 0.01941085244873673
+        },
+        {
+          "character": "8",
+          "probability": 0.01930660284625732
+        },
+        {
+          "character": "[",
+          "probability": 0.01886260582422293
+        },
+        {
+          "character": "G",
+          "probability": 0.01876160820667071
+        },
+        {
+          "character": "R",
+          "probability": 0.01692681190987121
+        },
+        {
+          "character": "Ç",
+          "probability": 0.016558443803346454
+        },
+        {
+          "character": "f",
+          "probability": 0.01643316071014246
+        }
+      ],
+      "A noite": [
+        {
+          "character": "n",
+          "probability": 0.02967691431835401
+        },
+        {
+          "character": "U",
+          "probability": 0.02914546558471602
+        },
+        {
+          "character": "Ç",
+          "probability": 0.028410915462556967
+        },
+        {
+          "character": "§",
+          "probability": 0.02444651859382193
+        },
+        {
+          "character": "2",
+          "probability": 0.021418508876538705
+        },
+        {
+          "character": "H",
+          "probability": 0.020103998366446434
+        },
+        {
+          "character": "9",
+          "probability": 0.020018115035335272
+        },
+        {
+          "character": "»",
+          "probability": 0.02001506193940804
+        },
+        {
+          "character": "R",
+          "probability": 0.01946517456178024
+        },
+        {
+          "character": "«",
+          "probability": 0.017741551320484963
+        }
+      ],
+      "O menino estava com": [
+        {
+          "character": "6",
+          "probability": 0.028578366481063194
+        },
+        {
+          "character": "k",
+          "probability": 0.02686948229994334
+        },
+        {
+          "character": "j",
+          "probability": 0.023668416074037718
+        },
+        {
+          "character": "E",
+          "probability": 0.023288233513115306
+        },
+        {
+          "character": "o",
+          "probability": 0.02320444421923122
+        },
+        {
+          "character": "ó",
+          "probability": 0.021942821100887674
+        },
+        {
+          "character": "]",
+          "probability": 0.021416690918490622
+        },
+        {
+          "character": "a",
+          "probability": 0.021204073011186868
+        },
+        {
+          "character": "\"",
+          "probability": 0.020734173883508736
+        },
+        {
+          "character": "9",
+          "probability": 0.017848831936704012
+        }
+      ],
+      "O médico estava com": [
+        {
+          "character": "6",
+          "probability": 0.028291656818202993
+        },
+        {
+          "character": "k",
+          "probability": 0.02626958633400942
+        },
+        {
+          "character": "E",
+          "probability": 0.023437750645481436
+        },
+        {
+          "character": "o",
+          "probability": 0.023019174598583367
+        },
+        {
+          "character": "j",
+          "probability": 0.022647247302622544
+        },
+        {
+          "character": "]",
+          "probability": 0.02193247316630062
+        },
+        {
+          "character": "ó",
+          "probability": 0.021757587204401994
+        },
+        {
+          "character": "a",
+          "probability": 0.02132009225404011
+        },
+        {
+          "character": "\"",
+          "probability": 0.021267704152289246
+        },
+        {
+          "character": "9",
+          "probability": 0.01723748772313374
+        }
+      ],
+      "Na floresta havia um": [
+        {
+          "character": "]",
+          "probability": 0.025293610198244387
+        },
+        {
+          "character": "J",
+          "probability": 0.02387524690301532
+        },
+        {
+          "character": "R",
+          "probability": 0.021309879805240135
+        },
+        {
+          "character": "Õ",
+          "probability": 0.02096257862976968
+        },
+        {
+          "character": "N",
+          "probability": 0.019565221850319694
+        },
+        {
+          "character": "ò",
+          "probability": 0.019182919716251953
+        },
+        {
+          "character": "(",
+          "probability": 0.01913698190081978
+        },
+        {
+          "character": "â",
+          "probability": 0.018907394807874563
+        },
+        {
+          "character": "é",
+          "probability": 0.01881735547672351
+        },
+        {
+          "character": "o",
+          "probability": 0.01868511775220538
+        }
+      ],
+      "Na montanha havia um": [
+        {
+          "character": "]",
+          "probability": 0.025007327603749983
+        },
+        {
+          "character": "J",
+          "probability": 0.023268880898245588
+        },
+        {
+          "character": "Õ",
+          "probability": 0.02176809430709524
+        },
+        {
+          "character": "ò",
+          "probability": 0.020700444355969006
+        },
+        {
+          "character": "R",
+          "probability": 0.019921079011849804
+        },
+        {
+          "character": "k",
+          "probability": 0.01931696524118139
+        },
+        {
+          "character": "o",
+          "probability": 0.01901220306902958
+        },
+        {
+          "character": "(",
+          "probability": 0.018505421522678017
+        },
+        {
+          "character": "N",
+          "probability": 0.01841318360359142
+        },
+        {
+          "character": "e",
+          "probability": 0.018070641126210693
+        }
+      ],
+      "O soldado pegou a": [
+        {
+          "character": "T",
+          "probability": 0.025936247725932605
+        },
+        {
+          "character": "é",
+          "probability": 0.02119755939773342
+        },
+        {
+          "character": "Õ",
+          "probability": 0.020950089616635522
+        },
+        {
+          "character": "w",
+          "probability": 0.020018547436212484
+        },
+        {
+          "character": "N",
+          "probability": 0.019677895283902142
+        },
+        {
+          "character": "d",
+          "probability": 0.017905718834517775
+        },
+        {
+          "character": "V",
+          "probability": 0.01786629700594213
+        },
+        {
+          "character": "'",
+          "probability": 0.01698361071264404
+        },
+        {
+          "character": ",",
+          "probability": 0.016821785583144896
+        },
+        {
+          "character": "S",
+          "probability": 0.01647189191686978
+        }
+      ],
+      "Um pintor pegou a": [
+        {
+          "character": "T",
+          "probability": 0.02956041909269787
+        },
+        {
+          "character": "é",
+          "probability": 0.021712966974422265
+        },
+        {
+          "character": "N",
+          "probability": 0.02125353033796535
+        },
+        {
+          "character": "Õ",
+          "probability": 0.020576771016800766
+        },
+        {
+          "character": "w",
+          "probability": 0.019525603150563627
+        },
+        {
+          "character": "Z",
+          "probability": 0.017690815620108342
+        },
+        {
+          "character": "8",
+          "probability": 0.01729974850734333
+        },
+        {
+          "character": "V",
+          "probability": 0.017296350186044772
+        },
+        {
+          "character": "'",
+          "probability": 0.017292791737566218
+        },
+        {
+          "character": "�",
+          "probability": 0.017126793545656122
+        }
+      ],
+      "Ela estava muito": [
+        {
+          "character": "!",
+          "probability": 0.040008903249176546
+        },
+        {
+          "character": "k",
+          "probability": 0.02664477226724756
+        },
+        {
+          "character": "8",
+          "probability": 0.024862057893933975
+        },
+        {
+          "character": "*",
+          "probability": 0.02353253478074444
+        },
+        {
+          "character": "0",
+          "probability": 0.02301944431475343
+        },
+        {
+          "character": "]",
+          "probability": 0.021829128209648746
+        },
+        {
+          "character": "c",
+          "probability": 0.021483695876743064
+        },
+        {
+          "character": "V",
+          "probability": 0.020441387222308736
+        },
+        {
+          "character": ",",
+          "probability": 0.02022744244184028
+        },
+        {
+          "character": "é",
+          "probability": 0.019415719213341214
+        }
+      ],
+      "Ele estava muito": [
+        {
+          "character": "!",
+          "probability": 0.04004628738392322
+        },
+        {
+          "character": "k",
+          "probability": 0.026440164970987817
+        },
+        {
+          "character": "8",
+          "probability": 0.02432897300538272
+        },
+        {
+          "character": "*",
+          "probability": 0.022968710864759247
+        },
+        {
+          "character": "0",
+          "probability": 0.02246437048316364
+        },
+        {
+          "character": "]",
+          "probability": 0.022185661635896536
+        },
+        {
+          "character": "c",
+          "probability": 0.02172384568518405
+        },
+        {
+          "character": "V",
+          "probability": 0.020584664476667854
+        },
+        {
+          "character": "é",
+          "probability": 0.019849238575140978
+        },
+        {
+          "character": ",",
+          "probability": 0.01914894438287513
+        }
+      ],
+      "O menino passou ": [
+        {
+          "character": "!",
+          "probability": 0.0249407074094431
+        },
+        {
+          "character": "é",
+          "probability": 0.02362438205363279
+        },
+        {
+          "character": "ú",
+          "probability": 0.02348871743214301
+        },
+        {
+          "character": "»",
+          "probability": 0.0214236461913571
+        },
+        {
+          "character": "K",
+          "probability": 0.01905116368291975
+        },
+        {
+          "character": "c",
+          "probability": 0.01829120201428211
+        },
+        {
+          "character": "E",
+          "probability": 0.017078432769984133
+        },
+        {
+          "character": "X",
+          "probability": 0.016736891233674278
+        },
+        {
+          "character": "I",
+          "probability": 0.01609067121071182
+        },
+        {
+          "character": "ô",
+          "probability": 0.015994067600133523
+        }
+      ],
+      "O médico passou ": [
+        {
+          "character": "!",
+          "probability": 0.02439648027542628
+        },
+        {
+          "character": "é",
+          "probability": 0.023047297153729225
+        },
+        {
+          "character": "ú",
+          "probability": 0.02295268829491799
+        },
+        {
+          "character": "»",
+          "probability": 0.022112776862127953
+        },
+        {
+          "character": "K",
+          "probability": 0.019383068552678923
+        },
+        {
+          "character": "c",
+          "probability": 0.017820882979056457
+        },
+        {
+          "character": "X",
+          "probability": 0.017554504883753975
+        },
+        {
+          "character": "E",
+          "probability": 0.01711134209764888
+        },
+        {
+          "character": "I",
+          "probability": 0.016211265422884712
+        },
+        {
+          "character": "-",
+          "probability": 0.016162938266457174
+        }
+      ],
+      "O soldado passou ": [
+        {
+          "character": "0",
+          "probability": 0.0315648689146066
+        },
+        {
+          "character": "N",
+          "probability": 0.029049698302597928
+        },
+        {
+          "character": "ú",
+          "probability": 0.02733386700848455
+        },
+        {
+          "character": "'",
+          "probability": 0.021797214702909847
+        },
+        {
+          "character": "é",
+          "probability": 0.018320928020790335
+        },
+        {
+          "character": "z",
+          "probability": 0.018226061295789707
+        },
+        {
+          "character": "I",
+          "probability": 0.01821065673608195
+        },
+        {
+          "character": "1",
+          "probability": 0.017486115994141765
+        },
+        {
+          "character": "R",
+          "probability": 0.016394506688098186
+        },
+        {
+          "character": "ç",
+          "probability": 0.01637136366489843
+        }
+      ],
+      "Um pintor passou ": [
+        {
+          "character": "N",
+          "probability": 0.032380742799544227
+        },
+        {
+          "character": "0",
+          "probability": 0.02785103789613884
+        },
+        {
+          "character": "ú",
+          "probability": 0.02627323926788843
+        },
+        {
+          "character": "'",
+          "probability": 0.021827422805754244
+        },
+        {
+          "character": "z",
+          "probability": 0.02081603487235301
+        },
+        {
+          "character": "�",
+          "probability": 0.019203001438256324
+        },
+        {
+          "character": "é",
+          "probability": 0.01833601048486573
+        },
+        {
+          "character": "I",
+          "probability": 0.017886834560529537
+        },
+        {
+          "character": "T",
+          "probability": 0.017719193351687982
+        },
+        {
+          "character": "Z",
+          "probability": 0.01690836298220772
+        }
+      ],
+      "Ela passou ": [
+        {
+          "character": "0",
+          "probability": 0.033040054608440256
+        },
+        {
+          "character": "i",
+          "probability": 0.031187413595674493
+        },
+        {
+          "character": "R",
+          "probability": 0.02242482843560044
+        },
+        {
+          "character": "á",
+          "probability": 0.020963946401534476
+        },
+        {
+          "character": "ú",
+          "probability": 0.01888618774989478
+        },
+        {
+          "character": "X",
+          "probability": 0.018816076499826438
+        },
+        {
+          "character": "P",
+          "probability": 0.018809797004775846
+        },
+        {
+          "character": "Ç",
+          "probability": 0.01762202444036126
+        },
+        {
+          "character": "ê",
+          "probability": 0.01751822859515117
+        },
+        {
+          "character": " ",
+          "probability": 0.01653928091196155
+        }
+      ],
+      "Ele passou ": [
+        {
+          "character": "0",
+          "probability": 0.03227810402056081
+        },
+        {
+          "character": "i",
+          "probability": 0.03201515683135688
+        },
+        {
+          "character": "R",
+          "probability": 0.022633124937140946
+        },
+        {
+          "character": "á",
+          "probability": 0.01963198972539641
+        },
+        {
+          "character": "X",
+          "probability": 0.01913178934222884
+        },
+        {
+          "character": "P",
+          "probability": 0.018165154453026272
+        },
+        {
+          "character": "ê",
+          "probability": 0.017521950890637586
+        },
+        {
+          "character": "U",
+          "probability": 0.017230670815886574
+        },
+        {
+          "character": "Ç",
+          "probability": 0.016985031603659172
+        },
+        {
+          "character": "ú",
+          "probability": 0.01692496382482918
+        }
+      ],
+      "O menino chegou em casa ": [
+        {
+          "character": "»",
+          "probability": 0.035614079248489125
+        },
+        {
+          "character": "«",
+          "probability": 0.02619293791493302
+        },
+        {
+          "character": "�",
+          "probability": 0.025817674261471784
+        },
+        {
+          "character": "i",
+          "probability": 0.022370554005616262
+        },
+        {
+          "character": "ú",
+          "probability": 0.02227118719587837
+        },
+        {
+          "character": "Z",
+          "probability": 0.021998158097691536
+        },
+        {
+          "character": "I",
+          "probability": 0.018614056257136892
+        },
+        {
+          "character": "C",
+          "probability": 0.018109953027628925
+        },
+        {
+          "character": "H",
+          "probability": 0.017300765634930198
+        },
+        {
+          "character": "í",
+          "probability": 0.01728990425941863
+        }
+      ],
+      "O médico chegou em casa ": [
+        {
+          "character": "»",
+          "probability": 0.03745409564008234
+        },
+        {
+          "character": "«",
+          "probability": 0.02515836514944034
+        },
+        {
+          "character": "�",
+          "probability": 0.02480883428524973
+        },
+        {
+          "character": "i",
+          "probability": 0.022619419264550886
+        },
+        {
+          "character": "ú",
+          "probability": 0.021943717517560087
+        },
+        {
+          "character": "Z",
+          "probability": 0.021142171622878795
+        },
+        {
+          "character": "C",
+          "probability": 0.01908668993229753
+        },
+        {
+          "character": "I",
+          "probability": 0.01883885029587094
+        },
+        {
+          "character": ";",
+          "probability": 0.017592709098097615
+        },
+        {
+          "character": "S",
+          "probability": 0.01694046047556403
+        }
+      ],
+      "O soldado chegou em casa ": [
+        {
+          "character": "!",
+          "probability": 0.03141077819932239
+        },
+        {
+          "character": "N",
+          "probability": 0.029117659001424264
+        },
+        {
+          "character": "Z",
+          "probability": 0.02778679822105841
+        },
+        {
+          "character": "«",
+          "probability": 0.026563822100434398
+        },
+        {
+          "character": "U",
+          "probability": 0.0223782385663562
+        },
+        {
+          "character": "R",
+          "probability": 0.020874582717965752
+        },
+        {
+          "character": "O",
+          "probability": 0.020021987080857825
+        },
+        {
+          "character": "á",
+          "probability": 0.019352474944739982
+        },
+        {
+          "character": "I",
+          "probability": 0.018056358752031397
+        },
+        {
+          "character": "i",
+          "probability": 0.01757161387421888
+        }
+      ],
+      "Um pintor chegou em casa ": [
+        {
+          "character": "!",
+          "probability": 0.03187571330997005
+        },
+        {
+          "character": "N",
+          "probability": 0.031230947965760297
+        },
+        {
+          "character": "Z",
+          "probability": 0.02889372692270994
+        },
+        {
+          "character": "«",
+          "probability": 0.02594923363329373
+        },
+        {
+          "character": "U",
+          "probability": 0.022392614779199887
+        },
+        {
+          "character": "R",
+          "probability": 0.020559504786048507
+        },
+        {
+          "character": "á",
+          "probability": 0.019555578253729205
+        },
+        {
+          "character": "O",
+          "probability": 0.01924992089894998
+        },
+        {
+          "character": "I",
+          "probability": 0.0188766969679015
+        },
+        {
+          "character": "[",
+          "probability": 0.018048277489872585
+        }
+      ],
+      "Ela chegou em casa ": [
+        {
+          "character": "i",
+          "probability": 0.024893827414817316
+        },
+        {
+          "character": "ó",
+          "probability": 0.022381351509466723
+        },
+        {
+          "character": "B",
+          "probability": 0.021968643092607314
+        },
+        {
+          "character": "Z",
+          "probability": 0.021128868649483684
+        },
+        {
+          "character": "�",
+          "probability": 0.02090736587238495
+        },
+        {
+          "character": "«",
+          "probability": 0.01962451915531588
+        },
+        {
+          "character": "E",
+          "probability": 0.019024023126446913
+        },
+        {
+          "character": "ú",
+          "probability": 0.0187710328465664
+        },
+        {
+          "character": "G",
+          "probability": 0.017272651878234107
+        },
+        {
+          "character": "o",
+          "probability": 0.0168619317619493
+        }
+      ],
+      "Ele chegou em casa ": [
+        {
+          "character": "i",
+          "probability": 0.02503396889364375
+        },
+        {
+          "character": "ó",
+          "probability": 0.02201325568562627
+        },
+        {
+          "character": "Z",
+          "probability": 0.0215981000678176
+        },
+        {
+          "character": "B",
+          "probability": 0.021245476000745087
+        },
+        {
+          "character": "�",
+          "probability": 0.02079861750734621
+        },
+        {
+          "character": "E",
+          "probability": 0.020262746153809894
+        },
+        {
+          "character": "«",
+          "probability": 0.02018898913494325
+        },
+        {
+          "character": "G",
+          "probability": 0.017397172010830384
+        },
+        {
+          "character": "ú",
+          "probability": 0.017299675113418754
+        },
+        {
+          "character": "o",
+          "probability": 0.01722183258315562
+        }
+      ],
+      "O menino entrou na sala e ficou em pé ": [
+        {
+          "character": "«",
+          "probability": 0.02860171500088261
+        },
+        {
+          "character": "X",
+          "probability": 0.025055260647559963
+        },
+        {
+          "character": "R",
+          "probability": 0.021753352298638073
+        },
+        {
+          "character": "H",
+          "probability": 0.020497644481298025
+        },
+        {
+          "character": "G",
+          "probability": 0.020033969399952934
+        },
+        {
+          "character": "i",
+          "probability": 0.019746144334235105
+        },
+        {
+          "character": "z",
+          "probability": 0.01844837169359782
+        },
+        {
+          "character": "n",
+          "probability": 0.01826267057335942
+        },
+        {
+          "character": "»",
+          "probability": 0.018217325047805242
+        },
+        {
+          "character": "I",
+          "probability": 0.017673237133164134
+        }
+      ],
+      "O médico entrou na sala e ficou em pé ": [
+        {
+          "character": "«",
+          "probability": 0.027158397929707815
+        },
+        {
+          "character": "X",
+          "probability": 0.02600017836793601
+        },
+        {
+          "character": "R",
+          "probability": 0.021121304181424716
+        },
+        {
+          "character": "G",
+          "probability": 0.021026030035370628
+        },
+        {
+          "character": "H",
+          "probability": 0.020764236763463163
+        },
+        {
+          "character": "i",
+          "probability": 0.02006191881903083
+        },
+        {
+          "character": "»",
+          "probability": 0.018515173281314613
+        },
+        {
+          "character": "z",
+          "probability": 0.01842923480727236
+        },
+        {
+          "character": "n",
+          "probability": 0.018323808868182096
+        },
+        {
+          "character": "K",
+          "probability": 0.017784155254035244
+        }
+      ],
+      "O soldado entrou na sala e ficou em pé ": [
+        {
+          "character": "«",
+          "probability": 0.02382942941474558
+        },
+        {
+          "character": "ô",
+          "probability": 0.02302651301698232
+        },
+        {
+          "character": "!",
+          "probability": 0.022775663317258093
+        },
+        {
+          "character": "R",
+          "probability": 0.022610109693195088
+        },
+        {
+          "character": "»",
+          "probability": 0.021894782345529173
+        },
+        {
+          "character": "B",
+          "probability": 0.021310016939511567
+        },
+        {
+          "character": "M",
+          "probability": 0.02074000655012887
+        },
+        {
+          "character": "N",
+          "probability": 0.01980346243012195
+        },
+        {
+          "character": "\n",
+          "probability": 0.019601293422427595
+        },
+        {
+          "character": "Ã",
+          "probability": 0.018990929352401834
+        }
+      ],
+      "Um pintor entrou na sala e ficou em pé ": [
+        {
+          "character": "«",
+          "probability": 0.024622524510992973
+        },
+        {
+          "character": "!",
+          "probability": 0.02343143408577212
+        },
+        {
+          "character": "R",
+          "probability": 0.022569063638678735
+        },
+        {
+          "character": "ô",
+          "probability": 0.021725877462234092
+        },
+        {
+          "character": "»",
+          "probability": 0.02142979612192048
+        },
+        {
+          "character": "N",
+          "probability": 0.021233622559031454
+        },
+        {
+          "character": "M",
+          "probability": 0.02105255937354303
+        },
+        {
+          "character": "B",
+          "probability": 0.02023747507893911
+        },
+        {
+          "character": "\n",
+          "probability": 0.018803615466641926
+        },
+        {
+          "character": "ú",
+          "probability": 0.01821285272022385
+        }
+      ],
+      "Ela entrou na sala e ficou em pé ": [
+        {
+          "character": "«",
+          "probability": 0.04047790587333016
+        },
+        {
+          "character": "ó",
+          "probability": 0.02663762397565599
+        },
+        {
+          "character": "í",
+          "probability": 0.025292256804982725
+        },
+        {
+          "character": "é",
+          "probability": 0.02518338539082268
+        },
+        {
+          "character": "»",
+          "probability": 0.02202958023447031
+        },
+        {
+          "character": "8",
+          "probability": 0.021928826116639433
+        },
+        {
+          "character": "ú",
+          "probability": 0.02166874782776931
+        },
+        {
+          "character": "'",
+          "probability": 0.020560133096562707
+        },
+        {
+          "character": "!",
+          "probability": 0.018954752066590193
+        },
+        {
+          "character": "z",
+          "probability": 0.01868356448072676
+        }
+      ],
+      "Ele entrou na sala e ficou em pé ": [
+        {
+          "character": "«",
+          "probability": 0.04108232932129208
+        },
+        {
+          "character": "ó",
+          "probability": 0.026235865870109534
+        },
+        {
+          "character": "í",
+          "probability": 0.026005453634077857
+        },
+        {
+          "character": "é",
+          "probability": 0.025389214594082273
+        },
+        {
+          "character": "»",
+          "probability": 0.022049304004223367
+        },
+        {
+          "character": "8",
+          "probability": 0.021664619683407195
+        },
+        {
+          "character": "ú",
+          "probability": 0.02086488091788889
+        },
+        {
+          "character": "'",
+          "probability": 0.020861740953545985
+        },
+        {
+          "character": "!",
+          "probability": 0.01911146052972141
+        },
+        {
+          "character": "v",
+          "probability": 0.018555678059192688
+        }
+      ],
+      "O menino voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "»",
+          "probability": 0.032206568564848034
+        },
+        {
+          "character": "N",
+          "probability": 0.03195194682054794
+        },
+        {
+          "character": "4",
+          "probability": 0.026544140403208672
+        },
+        {
+          "character": "«",
+          "probability": 0.023222191556032726
+        },
+        {
+          "character": "ó",
+          "probability": 0.019613603105006747
+        },
+        {
+          "character": "z",
+          "probability": 0.019177752067307124
+        },
+        {
+          "character": "ú",
+          "probability": 0.01857002305474332
+        },
+        {
+          "character": "\n",
+          "probability": 0.018339326345503257
+        },
+        {
+          "character": ":",
+          "probability": 0.017322783496066925
+        },
+        {
+          "character": "6",
+          "probability": 0.01709099186534037
+        }
+      ],
+      "O médico voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "»",
+          "probability": 0.03251310703798422
+        },
+        {
+          "character": "N",
+          "probability": 0.0315851629770595
+        },
+        {
+          "character": "4",
+          "probability": 0.026189040608047463
+        },
+        {
+          "character": "«",
+          "probability": 0.02255935206988813
+        },
+        {
+          "character": "ó",
+          "probability": 0.019552459063981703
+        },
+        {
+          "character": "z",
+          "probability": 0.019298301125609065
+        },
+        {
+          "character": "\n",
+          "probability": 0.018783391888541123
+        },
+        {
+          "character": "ú",
+          "probability": 0.018518101603672742
+        },
+        {
+          "character": ":",
+          "probability": 0.01738019817921661
+        },
+        {
+          "character": "6",
+          "probability": 0.0172416154259066
+        }
+      ],
+      "O soldado voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "J",
+          "probability": 0.02660362521986678
+        },
+        {
+          "character": "í",
+          "probability": 0.026128252682478193
+        },
+        {
+          "character": "E",
+          "probability": 0.025911422165534288
+        },
+        {
+          "character": "B",
+          "probability": 0.022865089772144423
+        },
+        {
+          "character": "ô",
+          "probability": 0.020672956265003345
+        },
+        {
+          "character": "Ç",
+          "probability": 0.019236134901962743
+        },
+        {
+          "character": "ú",
+          "probability": 0.018690864434217677
+        },
+        {
+          "character": "K",
+          "probability": 0.017333571813906937
+        },
+        {
+          "character": "X",
+          "probability": 0.017055990801889843
+        },
+        {
+          "character": "«",
+          "probability": 0.016802713399254675
+        }
+      ],
+      "Um pintor voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "í",
+          "probability": 0.026817342720789575
+        },
+        {
+          "character": "J",
+          "probability": 0.026639298128139758
+        },
+        {
+          "character": "E",
+          "probability": 0.02595636660075218
+        },
+        {
+          "character": "B",
+          "probability": 0.021884153764691258
+        },
+        {
+          "character": "ô",
+          "probability": 0.020036276813211986
+        },
+        {
+          "character": "Ç",
+          "probability": 0.019562076539565
+        },
+        {
+          "character": "ú",
+          "probability": 0.018270882411117472
+        },
+        {
+          "character": "X",
+          "probability": 0.016982647153850637
+        },
+        {
+          "character": "«",
+          "probability": 0.01697384796695137
+        },
+        {
+          "character": "K",
+          "probability": 0.016932086042980576
+        }
+      ],
+      "Ela voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "»",
+          "probability": 0.02947803500498773
+        },
+        {
+          "character": "I",
+          "probability": 0.02742378710582202
+        },
+        {
+          "character": "J",
+          "probability": 0.02613677194581899
+        },
+        {
+          "character": "«",
+          "probability": 0.025818289347134704
+        },
+        {
+          "character": "v",
+          "probability": 0.023986287228093116
+        },
+        {
+          "character": "ó",
+          "probability": 0.02350370367119468
+        },
+        {
+          "character": "c",
+          "probability": 0.02223553837633841
+        },
+        {
+          "character": "�",
+          "probability": 0.018766432583385312
+        },
+        {
+          "character": "G",
+          "probability": 0.01668091092657168
+        },
+        {
+          "character": "D",
+          "probability": 0.016097469410047263
+        }
+      ],
+      "Ele voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "»",
+          "probability": 0.029552176203501
+        },
+        {
+          "character": "I",
+          "probability": 0.027376529458158966
+        },
+        {
+          "character": "J",
+          "probability": 0.026228676234531133
+        },
+        {
+          "character": "«",
+          "probability": 0.025943655189536338
+        },
+        {
+          "character": "v",
+          "probability": 0.023891185664178922
+        },
+        {
+          "character": "ó",
+          "probability": 0.02341149504336603
+        },
+        {
+          "character": "c",
+          "probability": 0.022379663790902893
+        },
+        {
+          "character": "�",
+          "probability": 0.01863955374535005
+        },
+        {
+          "character": "G",
+          "probability": 0.01670863398009722
+        },
+        {
+          "character": "D",
+          "probability": 0.016118109582748952
+        }
+      ],
+      "O menino acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "B",
+          "probability": 0.02512464931471111
+        },
+        {
+          "character": "'",
+          "probability": 0.024377069288662533
+        },
+        {
+          "character": "�",
+          "probability": 0.02270180921808186
+        },
+        {
+          "character": "R",
+          "probability": 0.020912972963094575
+        },
+        {
+          "character": "N",
+          "probability": 0.02031562070237811
+        },
+        {
+          "character": "i",
+          "probability": 0.020003418557648943
+        },
+        {
+          "character": "«",
+          "probability": 0.019844931787422714
+        },
+        {
+          "character": "Z",
+          "probability": 0.01888411413858378
+        },
+        {
+          "character": "q",
+          "probability": 0.018513165315861183
+        },
+        {
+          "character": "ó",
+          "probability": 0.01665901577175775
+        }
+      ],
+      "O médico acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "B",
+          "probability": 0.025356858433125143
+        },
+        {
+          "character": "'",
+          "probability": 0.024251995043299737
+        },
+        {
+          "character": "�",
+          "probability": 0.022406432613694426
+        },
+        {
+          "character": "R",
+          "probability": 0.02071620127354943
+        },
+        {
+          "character": "i",
+          "probability": 0.020095529358384535
+        },
+        {
+          "character": "N",
+          "probability": 0.020037159897084815
+        },
+        {
+          "character": "«",
+          "probability": 0.0194957190463432
+        },
+        {
+          "character": "Z",
+          "probability": 0.018604418754599623
+        },
+        {
+          "character": "q",
+          "probability": 0.018008497298262063
+        },
+        {
+          "character": "ó",
+          "probability": 0.01661678105655771
+        }
+      ],
+      "O soldado acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "«",
+          "probability": 0.037070081052749136
+        },
+        {
+          "character": "z",
+          "probability": 0.03471851880646139
+        },
+        {
+          "character": "i",
+          "probability": 0.0336926091954033
+        },
+        {
+          "character": ",",
+          "probability": 0.027866883689402832
+        },
+        {
+          "character": "'",
+          "probability": 0.023070296851584342
+        },
+        {
+          "character": "ú",
+          "probability": 0.020788312619800353
+        },
+        {
+          "character": "[",
+          "probability": 0.019576535606017402
+        },
+        {
+          "character": "ó",
+          "probability": 0.019503025741079486
+        },
+        {
+          "character": "»",
+          "probability": 0.018794939902261547
+        },
+        {
+          "character": "H",
+          "probability": 0.017649730512701974
+        }
+      ],
+      "Um pintor acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "«",
+          "probability": 0.03705902159520863
+        },
+        {
+          "character": "z",
+          "probability": 0.03503702960694048
+        },
+        {
+          "character": "i",
+          "probability": 0.033098692631295355
+        },
+        {
+          "character": ",",
+          "probability": 0.02781990710583864
+        },
+        {
+          "character": "'",
+          "probability": 0.02326217238622961
+        },
+        {
+          "character": "ú",
+          "probability": 0.020437878317691796
+        },
+        {
+          "character": "[",
+          "probability": 0.01979112040658707
+        },
+        {
+          "character": "ó",
+          "probability": 0.01890908388920488
+        },
+        {
+          "character": "»",
+          "probability": 0.018602881443468017
+        },
+        {
+          "character": "H",
+          "probability": 0.017956554384591344
+        }
+      ],
+      "Ela acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "ú",
+          "probability": 0.030839569354067193
+        },
+        {
+          "character": "[",
+          "probability": 0.029319834053431304
+        },
+        {
+          "character": "á",
+          "probability": 0.02518982392475789
+        },
+        {
+          "character": "ò",
+          "probability": 0.023569662965154312
+        },
+        {
+          "character": "X",
+          "probability": 0.02260255609466
+        },
+        {
+          "character": "í",
+          "probability": 0.022331307190189564
+        },
+        {
+          "character": "z",
+          "probability": 0.02130978211258236
+        },
+        {
+          "character": "é",
+          "probability": 0.0194490379433649
+        },
+        {
+          "character": "B",
+          "probability": 0.018947605015450043
+        },
+        {
+          "character": "�",
+          "probability": 0.018860339509429797
+        }
+      ],
+      "Ele acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "ú",
+          "probability": 0.030361820396820345
+        },
+        {
+          "character": "[",
+          "probability": 0.029468164567355005
+        },
+        {
+          "character": "á",
+          "probability": 0.02498242324021575
+        },
+        {
+          "character": "ò",
+          "probability": 0.023497033906754367
+        },
+        {
+          "character": "X",
+          "probability": 0.0225690524863448
+        },
+        {
+          "character": "í",
+          "probability": 0.02254489719316362
+        },
+        {
+          "character": "z",
+          "probability": 0.021233482973553895
+        },
+        {
+          "character": "é",
+          "probability": 0.019503390905937813
+        },
+        {
+          "character": "B",
+          "probability": 0.018845494927898297
+        },
+        {
+          "character": "�",
+          "probability": 0.018843740447726666
+        }
+      ]
+    },
+    "distance_means": {
+      "8": 0.00047065473654946425,
+      "16": 0.00018360738823105157,
+      "32": 0.00010293093664240012,
+      "64": 2.901161085704717e-05,
+      "96": 1.9114391044017836e-05
+    }
+  },
+  "20000": {
+    "pairs": {
+      "historical": [
+        {
+          "prompts": [
+            "O homem",
+            "Na cidade"
+          ],
+          "jensen_shannon_nats": 0.07111992478904731
+        },
+        {
+          "prompts": [
+            "O homem",
+            "A mulher"
+          ],
+          "jensen_shannon_nats": 0.07283189115935594
+        },
+        {
+          "prompts": [
+            "A manhã",
+            "A noite"
+          ],
+          "jensen_shannon_nats": 0.055148453086863086
+        }
+      ],
+      "matched": [
+        {
+          "prompts": [
+            "O menino estava com",
+            "O médico estava com"
+          ],
+          "suffix": " estava com",
+          "suffix_length": 11,
+          "jensen_shannon_nats": 0.00036306358960614326
+        },
+        {
+          "prompts": [
+            "Na floresta havia um",
+            "Na montanha havia um"
+          ],
+          "suffix": " havia um",
+          "suffix_length": 9,
+          "jensen_shannon_nats": 0.00047159397601164094
+        },
+        {
+          "prompts": [
+            "O soldado pegou a",
+            "Um pintor pegou a"
+          ],
+          "suffix": " pegou a",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.0008182173199693405
+        },
+        {
+          "prompts": [
+            "Ela estava muito",
+            "Ele estava muito"
+          ],
+          "suffix": " estava muito",
+          "suffix_length": 13,
+          "jensen_shannon_nats": 0.0004792583408918115
+        }
+      ],
+      "distance": [
+        {
+          "target_length": 8,
+          "prompts": [
+            "O menino passou ",
+            "O médico passou "
+          ],
+          "suffix": " passou ",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.00037526482756632216
+        },
+        {
+          "target_length": 8,
+          "prompts": [
+            "O soldado passou ",
+            "Um pintor passou "
+          ],
+          "suffix": " passou ",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.0007596361772011112
+        },
+        {
+          "target_length": 8,
+          "prompts": [
+            "Ela passou ",
+            "Ele passou "
+          ],
+          "suffix": " passou ",
+          "suffix_length": 8,
+          "jensen_shannon_nats": 0.00024694858908964906
+        },
+        {
+          "target_length": 16,
+          "prompts": [
+            "O menino chegou em casa ",
+            "O médico chegou em casa "
+          ],
+          "suffix": " chegou em casa ",
+          "suffix_length": 16,
+          "jensen_shannon_nats": 0.0003565431696684726
+        },
+        {
+          "target_length": 16,
+          "prompts": [
+            "O soldado chegou em casa ",
+            "Um pintor chegou em casa "
+          ],
+          "suffix": " chegou em casa ",
+          "suffix_length": 16,
+          "jensen_shannon_nats": 6.462073863159115e-05
+        },
+        {
+          "target_length": 16,
+          "prompts": [
+            "Ela chegou em casa ",
+            "Ele chegou em casa "
+          ],
+          "suffix": " chegou em casa ",
+          "suffix_length": 16,
+          "jensen_shannon_nats": 0.00014125318557607906
+        },
+        {
+          "target_length": 32,
+          "prompts": [
+            "O menino entrou na sala e ficou em pé ",
+            "O médico entrou na sala e ficou em pé "
+          ],
+          "suffix": " entrou na sala e ficou em pé ",
+          "suffix_length": 30,
+          "jensen_shannon_nats": 0.00022553174777569527
+        },
+        {
+          "target_length": 32,
+          "prompts": [
+            "O soldado entrou na sala e ficou em pé ",
+            "Um pintor entrou na sala e ficou em pé "
+          ],
+          "suffix": " entrou na sala e ficou em pé ",
+          "suffix_length": 30,
+          "jensen_shannon_nats": 2.542937834655926e-05
+        },
+        {
+          "target_length": 32,
+          "prompts": [
+            "Ela entrou na sala e ficou em pé ",
+            "Ele entrou na sala e ficou em pé "
+          ],
+          "suffix": " entrou na sala e ficou em pé ",
+          "suffix_length": 30,
+          "jensen_shannon_nats": 1.2574124570802951e-06
+        },
+        {
+          "target_length": 64,
+          "prompts": [
+            "O menino voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+            "O médico voltou para casa, abriu a porta da sala e encontrou sobre a mesa "
+          ],
+          "suffix": " voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+          "suffix_length": 66,
+          "jensen_shannon_nats": 0.00010189434859884364
+        },
+        {
+          "target_length": 64,
+          "prompts": [
+            "O soldado voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+            "Um pintor voltou para casa, abriu a porta da sala e encontrou sobre a mesa "
+          ],
+          "suffix": " voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+          "suffix_length": 66,
+          "jensen_shannon_nats": 1.6014948992694167e-05
+        },
+        {
+          "target_length": 64,
+          "prompts": [
+            "Ela voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+            "Ele voltou para casa, abriu a porta da sala e encontrou sobre a mesa "
+          ],
+          "suffix": " voltou para casa, abriu a porta da sala e encontrou sobre a mesa ",
+          "suffix_length": 66,
+          "jensen_shannon_nats": 2.3921309959722213e-07
+        },
+        {
+          "target_length": 96,
+          "prompts": [
+            "O menino acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+            "O médico acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar "
+          ],
+          "suffix": " acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+          "suffix_length": 94,
+          "jensen_shannon_nats": 0.00014098118674195012
+        },
+        {
+          "target_length": 96,
+          "prompts": [
+            "O soldado acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+            "Um pintor acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar "
+          ],
+          "suffix": " acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+          "suffix_length": 94,
+          "jensen_shannon_nats": 1.6688187341180682e-05
+        },
+        {
+          "target_length": 96,
+          "prompts": [
+            "Ela acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+            "Ele acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar "
+          ],
+          "suffix": " acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ",
+          "suffix_length": 94,
+          "jensen_shannon_nats": 1.54904835740277e-07
+        }
+      ]
+    },
+    "top_10": {
+      "O homem": [
+        {
+          "character": " ",
+          "probability": 0.6081267509036844
+        },
+        {
+          "character": ",",
+          "probability": 0.08957700966386857
+        },
+        {
+          "character": "b",
+          "probability": 0.05749441571404427
+        },
+        {
+          "character": ".",
+          "probability": 0.05597244611792674
+        },
+        {
+          "character": "\n",
+          "probability": 0.045727195898369155
+        },
+        {
+          "character": "o",
+          "probability": 0.022474435572543208
+        },
+        {
+          "character": "ó",
+          "probability": 0.01322098811049636
+        },
+        {
+          "character": "e",
+          "probability": 0.010994288709105387
+        },
+        {
+          "character": ";",
+          "probability": 0.010531682618534046
+        },
+        {
+          "character": ":",
+          "probability": 0.009287111241767634
+        }
+      ],
+      "Na cidade": [
+        {
+          "character": " ",
+          "probability": 0.8498904448733968
+        },
+        {
+          "character": ",",
+          "probability": 0.07018001793670127
+        },
+        {
+          "character": ".",
+          "probability": 0.039055456504437834
+        },
+        {
+          "character": "\n",
+          "probability": 0.016384940961310247
+        },
+        {
+          "character": "s",
+          "probability": 0.006561412091555895
+        },
+        {
+          "character": ";",
+          "probability": 0.006082715321199096
+        },
+        {
+          "character": ":",
+          "probability": 0.003422816614664487
+        },
+        {
+          "character": "\"",
+          "probability": 0.0013419901930268648
+        },
+        {
+          "character": "-",
+          "probability": 0.0012040391468713582
+        },
+        {
+          "character": "i",
+          "probability": 0.0010540752513682238
+        }
+      ],
+      "A mulher": [
+        {
+          "character": " ",
+          "probability": 0.6718633134342262
+        },
+        {
+          "character": "a",
+          "probability": 0.06658602783337585
+        },
+        {
+          "character": "e",
+          "probability": 0.06088084047475032
+        },
+        {
+          "character": ",",
+          "probability": 0.05295768726358646
+        },
+        {
+          "character": "i",
+          "probability": 0.038540491220278354
+        },
+        {
+          "character": ".",
+          "probability": 0.033590962066272316
+        },
+        {
+          "character": "\n",
+          "probability": 0.028424738796379297
+        },
+        {
+          "character": "o",
+          "probability": 0.007161686948235227
+        },
+        {
+          "character": ";",
+          "probability": 0.007125968769026294
+        },
+        {
+          "character": "á",
+          "probability": 0.00613921350827252
+        }
+      ],
+      "A manhã": [
+        {
+          "character": " ",
+          "probability": 0.6086101183051721
+        },
+        {
+          "character": ",",
+          "probability": 0.1391426819911109
+        },
+        {
+          "character": ".",
+          "probability": 0.11545458811644793
+        },
+        {
+          "character": "o",
+          "probability": 0.05141025588652965
+        },
+        {
+          "character": "\n",
+          "probability": 0.0419584074156602
+        },
+        {
+          "character": ";",
+          "probability": 0.012313951383711299
+        },
+        {
+          "character": "-",
+          "probability": 0.004658830570146546
+        },
+        {
+          "character": ":",
+          "probability": 0.00443353081259688
+        },
+        {
+          "character": "e",
+          "probability": 0.004082994955770931
+        },
+        {
+          "character": ")",
+          "probability": 0.0036101052731403994
+        }
+      ],
+      "A noite": [
+        {
+          "character": " ",
+          "probability": 0.8184343841601841
+        },
+        {
+          "character": ",",
+          "probability": 0.07443225440122433
+        },
+        {
+          "character": ".",
+          "probability": 0.042496618828233225
+        },
+        {
+          "character": "\"",
+          "probability": 0.01581353507120431
+        },
+        {
+          "character": "\n",
+          "probability": 0.013497491249205617
+        },
+        {
+          "character": ":",
+          "probability": 0.009511789826637956
+        },
+        {
+          "character": "s",
+          "probability": 0.007932008010032424
+        },
+        {
+          "character": ")",
+          "probability": 0.0044200280023299985
+        },
+        {
+          "character": ";",
+          "probability": 0.004178340072742867
+        },
+        {
+          "character": "!",
+          "probability": 0.0016519182843363854
+        }
+      ],
+      "O menino estava com": [
+        {
+          "character": " ",
+          "probability": 0.4801716723250024
+        },
+        {
+          "character": "o",
+          "probability": 0.372468712297703
+        },
+        {
+          "character": "p",
+          "probability": 0.06494736730359608
+        },
+        {
+          "character": "e",
+          "probability": 0.016064899526328988
+        },
+        {
+          "character": "\n",
+          "probability": 0.01316014783677293
+        },
+        {
+          "character": "u",
+          "probability": 0.01168533995264
+        },
+        {
+          "character": "m",
+          "probability": 0.009793721514199221
+        },
+        {
+          "character": "i",
+          "probability": 0.009120263618930714
+        },
+        {
+          "character": "b",
+          "probability": 0.007260112393943135
+        },
+        {
+          "character": "a",
+          "probability": 0.003922681249218176
+        }
+      ],
+      "O médico estava com": [
+        {
+          "character": " ",
+          "probability": 0.4664200118785245
+        },
+        {
+          "character": "o",
+          "probability": 0.38395049141285476
+        },
+        {
+          "character": "p",
+          "probability": 0.06959519894962919
+        },
+        {
+          "character": "e",
+          "probability": 0.015871384939163995
+        },
+        {
+          "character": "u",
+          "probability": 0.012631167838841878
+        },
+        {
+          "character": "\n",
+          "probability": 0.010322141353997264
+        },
+        {
+          "character": "i",
+          "probability": 0.010184552206831574
+        },
+        {
+          "character": "m",
+          "probability": 0.008286900483515311
+        },
+        {
+          "character": "b",
+          "probability": 0.007198091578376854
+        },
+        {
+          "character": "a",
+          "probability": 0.0053012330204858776
+        }
+      ],
+      "Na floresta havia um": [
+        {
+          "character": " ",
+          "probability": 0.5103670858083057
+        },
+        {
+          "character": "a",
+          "probability": 0.4600679941690411
+        },
+        {
+          "character": "\n",
+          "probability": 0.01979800808456549
+        },
+        {
+          "character": ",",
+          "probability": 0.0015458983851098665
+        },
+        {
+          "character": ".",
+          "probability": 0.001493502707917759
+        },
+        {
+          "character": "b",
+          "probability": 0.0013149619066633042
+        },
+        {
+          "character": "i",
+          "probability": 0.0011745656032475266
+        },
+        {
+          "character": "e",
+          "probability": 0.0007691029878945315
+        },
+        {
+          "character": "o",
+          "probability": 0.0006504952044397932
+        },
+        {
+          "character": "u",
+          "probability": 0.00038298533234413796
+        }
+      ],
+      "Na montanha havia um": [
+        {
+          "character": " ",
+          "probability": 0.5360660330853917
+        },
+        {
+          "character": "a",
+          "probability": 0.43100332028496763
+        },
+        {
+          "character": "\n",
+          "probability": 0.022891842730276956
+        },
+        {
+          "character": ".",
+          "probability": 0.001813049470949425
+        },
+        {
+          "character": ",",
+          "probability": 0.0017768008919750273
+        },
+        {
+          "character": "b",
+          "probability": 0.0012333815808192301
+        },
+        {
+          "character": "i",
+          "probability": 0.0010088756020117124
+        },
+        {
+          "character": "e",
+          "probability": 0.0007733184066530329
+        },
+        {
+          "character": "o",
+          "probability": 0.00064244308470204
+        },
+        {
+          "character": "u",
+          "probability": 0.0003569560095555386
+        }
+      ],
+      "O soldado pegou a": [
+        {
+          "character": " ",
+          "probability": 0.6264941198974834
+        },
+        {
+          "character": "s",
+          "probability": 0.09239004099112268
+        },
+        {
+          "character": "o",
+          "probability": 0.05868698820606978
+        },
+        {
+          "character": "\n",
+          "probability": 0.03072571556997828
+        },
+        {
+          "character": "p",
+          "probability": 0.029669919297373604
+        },
+        {
+          "character": "l",
+          "probability": 0.027899868046549384
+        },
+        {
+          "character": "t",
+          "probability": 0.020785033579027005
+        },
+        {
+          "character": "c",
+          "probability": 0.014128020229830585
+        },
+        {
+          "character": "m",
+          "probability": 0.012707617464307363
+        },
+        {
+          "character": "d",
+          "probability": 0.011625868074515235
+        }
+      ],
+      "Um pintor pegou a": [
+        {
+          "character": " ",
+          "probability": 0.6437546565365954
+        },
+        {
+          "character": "s",
+          "probability": 0.09423015355495323
+        },
+        {
+          "character": "o",
+          "probability": 0.04292291004945429
+        },
+        {
+          "character": "\n",
+          "probability": 0.03266946995331091
+        },
+        {
+          "character": "l",
+          "probability": 0.029079289385590516
+        },
+        {
+          "character": "p",
+          "probability": 0.02774194313611162
+        },
+        {
+          "character": "t",
+          "probability": 0.019315972783966334
+        },
+        {
+          "character": "c",
+          "probability": 0.013941143155149372
+        },
+        {
+          "character": "m",
+          "probability": 0.01325761917772954
+        },
+        {
+          "character": "d",
+          "probability": 0.011688159333937052
+        }
+      ],
+      "Ela estava muito": [
+        {
+          "character": " ",
+          "probability": 0.5873163566272257
+        },
+        {
+          "character": "s",
+          "probability": 0.19336079146529095
+        },
+        {
+          "character": ",",
+          "probability": 0.07383435100114455
+        },
+        {
+          "character": ".",
+          "probability": 0.0629220535962852
+        },
+        {
+          "character": "r",
+          "probability": 0.030933402782341888
+        },
+        {
+          "character": "\n",
+          "probability": 0.01899074201256288
+        },
+        {
+          "character": "u",
+          "probability": 0.011285267847974168
+        },
+        {
+          "character": ";",
+          "probability": 0.0061824485123543795
+        },
+        {
+          "character": ":",
+          "probability": 0.0040165316600481085
+        },
+        {
+          "character": "!",
+          "probability": 0.0016030270988237167
+        }
+      ],
+      "Ele estava muito": [
+        {
+          "character": " ",
+          "probability": 0.5785711916652814
+        },
+        {
+          "character": "s",
+          "probability": 0.20670011397947022
+        },
+        {
+          "character": ",",
+          "probability": 0.07461516928348376
+        },
+        {
+          "character": ".",
+          "probability": 0.06547335329304153
+        },
+        {
+          "character": "r",
+          "probability": 0.02349790168184914
+        },
+        {
+          "character": "\n",
+          "probability": 0.02001075609301282
+        },
+        {
+          "character": "u",
+          "probability": 0.010249767300274224
+        },
+        {
+          "character": ";",
+          "probability": 0.006649105713826956
+        },
+        {
+          "character": ":",
+          "probability": 0.0041355073432414
+        },
+        {
+          "character": "!",
+          "probability": 0.001773294319200038
+        }
+      ],
+      "O menino passou ": [
+        {
+          "character": "a",
+          "probability": 0.2648788270359697
+        },
+        {
+          "character": "o",
+          "probability": 0.12984210506779037
+        },
+        {
+          "character": "d",
+          "probability": 0.08367902256245048
+        },
+        {
+          "character": "e",
+          "probability": 0.07608743567304373
+        },
+        {
+          "character": "c",
+          "probability": 0.05842805607051247
+        },
+        {
+          "character": "u",
+          "probability": 0.05442903013821348
+        },
+        {
+          "character": "p",
+          "probability": 0.052881158233209734
+        },
+        {
+          "character": "s",
+          "probability": 0.044576809129804655
+        },
+        {
+          "character": "q",
+          "probability": 0.044415112055629716
+        },
+        {
+          "character": "n",
+          "probability": 0.031205947329224045
+        }
+      ],
+      "O médico passou ": [
+        {
+          "character": "a",
+          "probability": 0.27520476011052714
+        },
+        {
+          "character": "o",
+          "probability": 0.13367475677684795
+        },
+        {
+          "character": "d",
+          "probability": 0.07882195938122138
+        },
+        {
+          "character": "e",
+          "probability": 0.07255561226224
+        },
+        {
+          "character": "c",
+          "probability": 0.057985675165004906
+        },
+        {
+          "character": "u",
+          "probability": 0.05756631484453703
+        },
+        {
+          "character": "p",
+          "probability": 0.054713778252780065
+        },
+        {
+          "character": "s",
+          "probability": 0.04428864873066146
+        },
+        {
+          "character": "q",
+          "probability": 0.039219302111236864
+        },
+        {
+          "character": "n",
+          "probability": 0.02967139017136583
+        }
+      ],
+      "O soldado passou ": [
+        {
+          "character": "a",
+          "probability": 0.30264064937326696
+        },
+        {
+          "character": "o",
+          "probability": 0.14869781896154674
+        },
+        {
+          "character": "e",
+          "probability": 0.07533553094497311
+        },
+        {
+          "character": "d",
+          "probability": 0.06716047534912568
+        },
+        {
+          "character": "u",
+          "probability": 0.053065683275728345
+        },
+        {
+          "character": "c",
+          "probability": 0.0489538480618244
+        },
+        {
+          "character": "p",
+          "probability": 0.04801835046519646
+        },
+        {
+          "character": "s",
+          "probability": 0.04383239309128778
+        },
+        {
+          "character": "q",
+          "probability": 0.03112784443355281
+        },
+        {
+          "character": "n",
+          "probability": 0.027501937191999646
+        }
+      ],
+      "Um pintor passou ": [
+        {
+          "character": "a",
+          "probability": 0.28476846864324185
+        },
+        {
+          "character": "o",
+          "probability": 0.1469352751481789
+        },
+        {
+          "character": "e",
+          "probability": 0.07373294046506472
+        },
+        {
+          "character": "d",
+          "probability": 0.06589664345899053
+        },
+        {
+          "character": "c",
+          "probability": 0.05575404052638436
+        },
+        {
+          "character": "u",
+          "probability": 0.05500428251392092
+        },
+        {
+          "character": "p",
+          "probability": 0.049437308923168895
+        },
+        {
+          "character": "s",
+          "probability": 0.047787249945399915
+        },
+        {
+          "character": "q",
+          "probability": 0.037178027599893394
+        },
+        {
+          "character": "n",
+          "probability": 0.027280253230195384
+        }
+      ],
+      "Ela passou ": [
+        {
+          "character": "a",
+          "probability": 0.2906959987925062
+        },
+        {
+          "character": "o",
+          "probability": 0.14333066262796404
+        },
+        {
+          "character": "d",
+          "probability": 0.08085640474835519
+        },
+        {
+          "character": "e",
+          "probability": 0.0766634790223564
+        },
+        {
+          "character": "c",
+          "probability": 0.04933949670073771
+        },
+        {
+          "character": "p",
+          "probability": 0.045283451977271426
+        },
+        {
+          "character": "u",
+          "probability": 0.04307960651976573
+        },
+        {
+          "character": "q",
+          "probability": 0.04304263659836532
+        },
+        {
+          "character": "s",
+          "probability": 0.04147855100644066
+        },
+        {
+          "character": "n",
+          "probability": 0.03507956383676806
+        }
+      ],
+      "Ele passou ": [
+        {
+          "character": "a",
+          "probability": 0.30292945131567134
+        },
+        {
+          "character": "o",
+          "probability": 0.14496306343901613
+        },
+        {
+          "character": "e",
+          "probability": 0.07723706078647183
+        },
+        {
+          "character": "d",
+          "probability": 0.0720300961482698
+        },
+        {
+          "character": "c",
+          "probability": 0.049648156959590434
+        },
+        {
+          "character": "p",
+          "probability": 0.04400581157923865
+        },
+        {
+          "character": "u",
+          "probability": 0.042793999071152285
+        },
+        {
+          "character": "q",
+          "probability": 0.041196240169558716
+        },
+        {
+          "character": "s",
+          "probability": 0.04117758269256592
+        },
+        {
+          "character": "n",
+          "probability": 0.03636537633658344
+        }
+      ],
+      "O menino chegou em casa ": [
+        {
+          "character": "d",
+          "probability": 0.34579784542116365
+        },
+        {
+          "character": "e",
+          "probability": 0.11383443700232572
+        },
+        {
+          "character": "a",
+          "probability": 0.06639144081993413
+        },
+        {
+          "character": "p",
+          "probability": 0.05836482479832989
+        },
+        {
+          "character": "c",
+          "probability": 0.0487991908057966
+        },
+        {
+          "character": "n",
+          "probability": 0.041839894609077666
+        },
+        {
+          "character": "q",
+          "probability": 0.033205757420015185
+        },
+        {
+          "character": "f",
+          "probability": 0.032982904533805035
+        },
+        {
+          "character": "m",
+          "probability": 0.030525334823860308
+        },
+        {
+          "character": "s",
+          "probability": 0.02923024345489465
+        }
+      ],
+      "O médico chegou em casa ": [
+        {
+          "character": "d",
+          "probability": 0.3498763249357229
+        },
+        {
+          "character": "e",
+          "probability": 0.11819440721516508
+        },
+        {
+          "character": "a",
+          "probability": 0.06306572669597836
+        },
+        {
+          "character": "p",
+          "probability": 0.06022073724486334
+        },
+        {
+          "character": "c",
+          "probability": 0.04776869297047777
+        },
+        {
+          "character": "n",
+          "probability": 0.039327242224999504
+        },
+        {
+          "character": "f",
+          "probability": 0.03409930875160617
+        },
+        {
+          "character": "m",
+          "probability": 0.03018738850875624
+        },
+        {
+          "character": "q",
+          "probability": 0.030125505429232254
+        },
+        {
+          "character": "s",
+          "probability": 0.028105051484972852
+        }
+      ],
+      "O soldado chegou em casa ": [
+        {
+          "character": "d",
+          "probability": 0.27088949781598376
+        },
+        {
+          "character": "e",
+          "probability": 0.11268466547223886
+        },
+        {
+          "character": "a",
+          "probability": 0.08603905033382953
+        },
+        {
+          "character": "p",
+          "probability": 0.06500124829733933
+        },
+        {
+          "character": "c",
+          "probability": 0.055815974048043
+        },
+        {
+          "character": "n",
+          "probability": 0.037274153295715005
+        },
+        {
+          "character": "s",
+          "probability": 0.03626374025370585
+        },
+        {
+          "character": "f",
+          "probability": 0.03489915174571415
+        },
+        {
+          "character": "m",
+          "probability": 0.03302924283175851
+        },
+        {
+          "character": "q",
+          "probability": 0.03288575396504988
+        }
+      ],
+      "Um pintor chegou em casa ": [
+        {
+          "character": "d",
+          "probability": 0.2765417545908375
+        },
+        {
+          "character": "e",
+          "probability": 0.11105758341175422
+        },
+        {
+          "character": "a",
+          "probability": 0.08436568960128882
+        },
+        {
+          "character": "p",
+          "probability": 0.06358969554681489
+        },
+        {
+          "character": "c",
+          "probability": 0.05562548136380779
+        },
+        {
+          "character": "n",
+          "probability": 0.03739822337618955
+        },
+        {
+          "character": "s",
+          "probability": 0.03689616911257525
+        },
+        {
+          "character": "f",
+          "probability": 0.034319267091030004
+        },
+        {
+          "character": "q",
+          "probability": 0.034188631469822074
+        },
+        {
+          "character": "m",
+          "probability": 0.032962562775043176
+        }
+      ],
+      "Ela chegou em casa ": [
+        {
+          "character": "d",
+          "probability": 0.24476320056439216
+        },
+        {
+          "character": "e",
+          "probability": 0.09927119369649402
+        },
+        {
+          "character": "a",
+          "probability": 0.08514621019330508
+        },
+        {
+          "character": "p",
+          "probability": 0.06611269710946724
+        },
+        {
+          "character": "c",
+          "probability": 0.05981889459121938
+        },
+        {
+          "character": "f",
+          "probability": 0.04048817094943424
+        },
+        {
+          "character": "n",
+          "probability": 0.03925233413592191
+        },
+        {
+          "character": "m",
+          "probability": 0.03842528097999501
+        },
+        {
+          "character": "s",
+          "probability": 0.036958791323334274
+        },
+        {
+          "character": "o",
+          "probability": 0.030693822232494443
+        }
+      ],
+      "Ele chegou em casa ": [
+        {
+          "character": "d",
+          "probability": 0.23359894049005842
+        },
+        {
+          "character": "e",
+          "probability": 0.09912703722146475
+        },
+        {
+          "character": "a",
+          "probability": 0.0885129717908774
+        },
+        {
+          "character": "p",
+          "probability": 0.06652039797187888
+        },
+        {
+          "character": "c",
+          "probability": 0.062191440471762005
+        },
+        {
+          "character": "f",
+          "probability": 0.04058930571569511
+        },
+        {
+          "character": "n",
+          "probability": 0.0399530249697144
+        },
+        {
+          "character": "m",
+          "probability": 0.039133631479937335
+        },
+        {
+          "character": "s",
+          "probability": 0.03772407329465978
+        },
+        {
+          "character": "o",
+          "probability": 0.0327765517710935
+        }
+      ],
+      "O menino entrou na sala e ficou em pé ": [
+        {
+          "character": "a",
+          "probability": 0.11248216880145402
+        },
+        {
+          "character": "u",
+          "probability": 0.09973166315958915
+        },
+        {
+          "character": "c",
+          "probability": 0.08238434970561333
+        },
+        {
+          "character": "e",
+          "probability": 0.07567110652596687
+        },
+        {
+          "character": "d",
+          "probability": 0.07353897219496612
+        },
+        {
+          "character": "o",
+          "probability": 0.06945714602324982
+        },
+        {
+          "character": "q",
+          "probability": 0.06430452146483533
+        },
+        {
+          "character": "s",
+          "probability": 0.06430165455832206
+        },
+        {
+          "character": "p",
+          "probability": 0.060180156270306276
+        },
+        {
+          "character": "m",
+          "probability": 0.04766866204153931
+        }
+      ],
+      "O médico entrou na sala e ficou em pé ": [
+        {
+          "character": "a",
+          "probability": 0.11588009156220003
+        },
+        {
+          "character": "u",
+          "probability": 0.10104692027951204
+        },
+        {
+          "character": "d",
+          "probability": 0.07678968268195438
+        },
+        {
+          "character": "c",
+          "probability": 0.07661237249358925
+        },
+        {
+          "character": "e",
+          "probability": 0.07601796454505363
+        },
+        {
+          "character": "o",
+          "probability": 0.07196012855072542
+        },
+        {
+          "character": "s",
+          "probability": 0.06333398789808763
+        },
+        {
+          "character": "p",
+          "probability": 0.061529983635454276
+        },
+        {
+          "character": "q",
+          "probability": 0.059833643856179876
+        },
+        {
+          "character": "m",
+          "probability": 0.047038025012614705
+        }
+      ],
+      "O soldado entrou na sala e ficou em pé ": [
+        {
+          "character": "a",
+          "probability": 0.12118075016084096
+        },
+        {
+          "character": "u",
+          "probability": 0.09566870301976851
+        },
+        {
+          "character": "o",
+          "probability": 0.08896208454571346
+        },
+        {
+          "character": "c",
+          "probability": 0.08584473182527114
+        },
+        {
+          "character": "d",
+          "probability": 0.07877906625098327
+        },
+        {
+          "character": "q",
+          "probability": 0.07680764082814766
+        },
+        {
+          "character": "e",
+          "probability": 0.06529080331897588
+        },
+        {
+          "character": "p",
+          "probability": 0.06512544733873539
+        },
+        {
+          "character": "s",
+          "probability": 0.05182266692349963
+        },
+        {
+          "character": "m",
+          "probability": 0.04244580706912104
+        }
+      ],
+      "Um pintor entrou na sala e ficou em pé ": [
+        {
+          "character": "a",
+          "probability": 0.1192880237089057
+        },
+        {
+          "character": "u",
+          "probability": 0.09566815598500962
+        },
+        {
+          "character": "o",
+          "probability": 0.08746211924755483
+        },
+        {
+          "character": "c",
+          "probability": 0.08651123456673938
+        },
+        {
+          "character": "d",
+          "probability": 0.08015044860774702
+        },
+        {
+          "character": "q",
+          "probability": 0.0771458438824502
+        },
+        {
+          "character": "p",
+          "probability": 0.06561091778370173
+        },
+        {
+          "character": "e",
+          "probability": 0.06521531839553922
+        },
+        {
+          "character": "s",
+          "probability": 0.051333942131373586
+        },
+        {
+          "character": "m",
+          "probability": 0.04298883276024859
+        }
+      ],
+      "Ela entrou na sala e ficou em pé ": [
+        {
+          "character": "a",
+          "probability": 0.13654239907351118
+        },
+        {
+          "character": "d",
+          "probability": 0.11737927172727179
+        },
+        {
+          "character": "q",
+          "probability": 0.10214793178893349
+        },
+        {
+          "character": "u",
+          "probability": 0.0893669591085824
+        },
+        {
+          "character": "o",
+          "probability": 0.08610352399026092
+        },
+        {
+          "character": "c",
+          "probability": 0.07432118273211563
+        },
+        {
+          "character": "e",
+          "probability": 0.05904617089496962
+        },
+        {
+          "character": "p",
+          "probability": 0.052734742024903296
+        },
+        {
+          "character": "s",
+          "probability": 0.05141022716553313
+        },
+        {
+          "character": "m",
+          "probability": 0.0427611272010764
+        }
+      ],
+      "Ele entrou na sala e ficou em pé ": [
+        {
+          "character": "a",
+          "probability": 0.13646631229138886
+        },
+        {
+          "character": "d",
+          "probability": 0.11731101050620686
+        },
+        {
+          "character": "q",
+          "probability": 0.10233704756435298
+        },
+        {
+          "character": "u",
+          "probability": 0.08967851798502874
+        },
+        {
+          "character": "o",
+          "probability": 0.08617873526354929
+        },
+        {
+          "character": "c",
+          "probability": 0.07471891514114573
+        },
+        {
+          "character": "e",
+          "probability": 0.05898199904120335
+        },
+        {
+          "character": "p",
+          "probability": 0.052468669462469156
+        },
+        {
+          "character": "s",
+          "probability": 0.05139029008786881
+        },
+        {
+          "character": "m",
+          "probability": 0.04261258010994335
+        }
+      ],
+      "O menino voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "d",
+          "probability": 0.2212291169069513
+        },
+        {
+          "character": "p",
+          "probability": 0.0934961370266319
+        },
+        {
+          "character": "c",
+          "probability": 0.08604349648645852
+        },
+        {
+          "character": "e",
+          "probability": 0.08244645683087859
+        },
+        {
+          "character": "a",
+          "probability": 0.06397524831540591
+        },
+        {
+          "character": "m",
+          "probability": 0.047811949533933
+        },
+        {
+          "character": "f",
+          "probability": 0.04679758112593353
+        },
+        {
+          "character": "s",
+          "probability": 0.04511161944084554
+        },
+        {
+          "character": "r",
+          "probability": 0.03439907086739254
+        },
+        {
+          "character": "t",
+          "probability": 0.031855350742838406
+        }
+      ],
+      "O médico voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "d",
+          "probability": 0.22587631342529899
+        },
+        {
+          "character": "p",
+          "probability": 0.09507952163013386
+        },
+        {
+          "character": "e",
+          "probability": 0.08513324072148092
+        },
+        {
+          "character": "c",
+          "probability": 0.08446539181603603
+        },
+        {
+          "character": "a",
+          "probability": 0.06347018561768053
+        },
+        {
+          "character": "m",
+          "probability": 0.04765639814890546
+        },
+        {
+          "character": "f",
+          "probability": 0.04616652693361333
+        },
+        {
+          "character": "s",
+          "probability": 0.04381895013823286
+        },
+        {
+          "character": "r",
+          "probability": 0.0348257476618448
+        },
+        {
+          "character": "t",
+          "probability": 0.030808129687882803
+        }
+      ],
+      "O soldado voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "d",
+          "probability": 0.23112630825596522
+        },
+        {
+          "character": "p",
+          "probability": 0.09963062043350825
+        },
+        {
+          "character": "e",
+          "probability": 0.07885110876358217
+        },
+        {
+          "character": "c",
+          "probability": 0.07778329518546015
+        },
+        {
+          "character": "a",
+          "probability": 0.06396023564479071
+        },
+        {
+          "character": "f",
+          "probability": 0.05097696526732518
+        },
+        {
+          "character": "s",
+          "probability": 0.048664066197530206
+        },
+        {
+          "character": "m",
+          "probability": 0.045603608852022845
+        },
+        {
+          "character": "v",
+          "probability": 0.030758784522682565
+        },
+        {
+          "character": "r",
+          "probability": 0.030532663677241674
+        }
+      ],
+      "Um pintor voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "d",
+          "probability": 0.23094416722216585
+        },
+        {
+          "character": "p",
+          "probability": 0.09956513709110557
+        },
+        {
+          "character": "e",
+          "probability": 0.07829724149439994
+        },
+        {
+          "character": "c",
+          "probability": 0.07798220925869835
+        },
+        {
+          "character": "a",
+          "probability": 0.06297852348395173
+        },
+        {
+          "character": "f",
+          "probability": 0.05132983259179969
+        },
+        {
+          "character": "s",
+          "probability": 0.04853915666714061
+        },
+        {
+          "character": "m",
+          "probability": 0.04591289905435853
+        },
+        {
+          "character": "r",
+          "probability": 0.031167822895088657
+        },
+        {
+          "character": "v",
+          "probability": 0.030252971565010986
+        }
+      ],
+      "Ela voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "d",
+          "probability": 0.20710286048788834
+        },
+        {
+          "character": "c",
+          "probability": 0.09513552812976142
+        },
+        {
+          "character": "p",
+          "probability": 0.08670717861993116
+        },
+        {
+          "character": "e",
+          "probability": 0.07309209762117061
+        },
+        {
+          "character": "a",
+          "probability": 0.06490592598600951
+        },
+        {
+          "character": "f",
+          "probability": 0.05394543539763635
+        },
+        {
+          "character": "s",
+          "probability": 0.04966155558643028
+        },
+        {
+          "character": "m",
+          "probability": 0.04199311934298306
+        },
+        {
+          "character": "t",
+          "probability": 0.03428945347788117
+        },
+        {
+          "character": "r",
+          "probability": 0.03323213256531969
+        }
+      ],
+      "Ele voltou para casa, abriu a porta da sala e encontrou sobre a mesa ": [
+        {
+          "character": "d",
+          "probability": 0.20670500268830733
+        },
+        {
+          "character": "c",
+          "probability": 0.09535681570215858
+        },
+        {
+          "character": "p",
+          "probability": 0.08670562250699552
+        },
+        {
+          "character": "e",
+          "probability": 0.07306623646087508
+        },
+        {
+          "character": "a",
+          "probability": 0.06500602781431712
+        },
+        {
+          "character": "f",
+          "probability": 0.053948840292588625
+        },
+        {
+          "character": "s",
+          "probability": 0.04970881735463608
+        },
+        {
+          "character": "m",
+          "probability": 0.041991975245712305
+        },
+        {
+          "character": "t",
+          "probability": 0.034300178826526986
+        },
+        {
+          "character": "r",
+          "probability": 0.033268279631980494
+        }
+      ],
+      "O menino acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "a",
+          "probability": 0.21522143873746494
+        },
+        {
+          "character": "d",
+          "probability": 0.17321720399906584
+        },
+        {
+          "character": "e",
+          "probability": 0.11288517035503619
+        },
+        {
+          "character": "o",
+          "probability": 0.09485244260149991
+        },
+        {
+          "character": "p",
+          "probability": 0.05874464782491477
+        },
+        {
+          "character": "c",
+          "probability": 0.05151709350651213
+        },
+        {
+          "character": "q",
+          "probability": 0.04265050789203781
+        },
+        {
+          "character": "n",
+          "probability": 0.039250806960173155
+        },
+        {
+          "character": "u",
+          "probability": 0.03428306767444128
+        },
+        {
+          "character": "s",
+          "probability": 0.0332786329024082
+        }
+      ],
+      "O médico acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "a",
+          "probability": 0.2194303832372454
+        },
+        {
+          "character": "d",
+          "probability": 0.1732278386468579
+        },
+        {
+          "character": "e",
+          "probability": 0.1138095114930293
+        },
+        {
+          "character": "o",
+          "probability": 0.09347516876404381
+        },
+        {
+          "character": "p",
+          "probability": 0.06129502957164901
+        },
+        {
+          "character": "c",
+          "probability": 0.05102075751083767
+        },
+        {
+          "character": "q",
+          "probability": 0.039282070859745506
+        },
+        {
+          "character": "n",
+          "probability": 0.03803735943471239
+        },
+        {
+          "character": "u",
+          "probability": 0.03480089899807181
+        },
+        {
+          "character": "s",
+          "probability": 0.03310139930390606
+        }
+      ],
+      "O soldado acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "d",
+          "probability": 0.2029899401218468
+        },
+        {
+          "character": "a",
+          "probability": 0.1959297214967053
+        },
+        {
+          "character": "e",
+          "probability": 0.11055926142786866
+        },
+        {
+          "character": "o",
+          "probability": 0.08124556634867297
+        },
+        {
+          "character": "p",
+          "probability": 0.05717866163880066
+        },
+        {
+          "character": "c",
+          "probability": 0.053349628588906135
+        },
+        {
+          "character": "n",
+          "probability": 0.04232787208987608
+        },
+        {
+          "character": "q",
+          "probability": 0.03839959934375984
+        },
+        {
+          "character": "s",
+          "probability": 0.03424609319129445
+        },
+        {
+          "character": "u",
+          "probability": 0.0293951550489672
+        }
+      ],
+      "Um pintor acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "d",
+          "probability": 0.20483472693745342
+        },
+        {
+          "character": "a",
+          "probability": 0.19715113957893704
+        },
+        {
+          "character": "e",
+          "probability": 0.10938939093658423
+        },
+        {
+          "character": "o",
+          "probability": 0.08170058789920405
+        },
+        {
+          "character": "p",
+          "probability": 0.05702490326624069
+        },
+        {
+          "character": "c",
+          "probability": 0.05280682895280377
+        },
+        {
+          "character": "n",
+          "probability": 0.04182974029105283
+        },
+        {
+          "character": "q",
+          "probability": 0.037404817831884894
+        },
+        {
+          "character": "s",
+          "probability": 0.03468749112045406
+        },
+        {
+          "character": "u",
+          "probability": 0.029623012831322626
+        }
+      ],
+      "Ela acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "a",
+          "probability": 0.21148952338651592
+        },
+        {
+          "character": "d",
+          "probability": 0.1580873420533221
+        },
+        {
+          "character": "e",
+          "probability": 0.10491689631316654
+        },
+        {
+          "character": "o",
+          "probability": 0.09848403245429824
+        },
+        {
+          "character": "p",
+          "probability": 0.05320235330025027
+        },
+        {
+          "character": "q",
+          "probability": 0.05048596443278031
+        },
+        {
+          "character": "c",
+          "probability": 0.050431419105068695
+        },
+        {
+          "character": "u",
+          "probability": 0.041890783220473564
+        },
+        {
+          "character": "n",
+          "probability": 0.0404042094171647
+        },
+        {
+          "character": "s",
+          "probability": 0.03419060317806291
+        }
+      ],
+      "Ele acordou cedo, abriu a janela e viu que a chuva tinha parado. Depois saiu de casa para buscar ": [
+        {
+          "character": "a",
+          "probability": 0.2114099910555716
+        },
+        {
+          "character": "d",
+          "probability": 0.15808098754930922
+        },
+        {
+          "character": "e",
+          "probability": 0.1047977816649505
+        },
+        {
+          "character": "o",
+          "probability": 0.09844098819981073
+        },
+        {
+          "character": "p",
+          "probability": 0.053220677866794526
+        },
+        {
+          "character": "c",
+          "probability": 0.05047683416858441
+        },
+        {
+          "character": "q",
+          "probability": 0.05044955906788867
+        },
+        {
+          "character": "u",
+          "probability": 0.04198553617083987
+        },
+        {
+          "character": "n",
+          "probability": 0.040341473404315466
+        },
+        {
+          "character": "s",
+          "probability": 0.034212443611005984
+        }
+      ]
+    },
+    "distance_means": {
+      "8": 0.0004606165312856941,
+      "16": 0.00018747236462538094,
+      "32": 8.407284619311161e-05,
+      "64": 3.938283689704501e-05,
+      "96": 5.2608092972957026e-05
+    }
+  }
+}

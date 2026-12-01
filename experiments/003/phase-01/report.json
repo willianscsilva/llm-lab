@@ -1,0 +1,152 @@
+{
+  "reason": "budget_complete",
+  "last_valid_step": 20000,
+  "best": {
+    "step": 20000,
+    "loss": 1.6377572175115347
+  },
+  "elapsed_seconds": 5138.649290050962,
+  "update_seconds": 4836.618794245529,
+  "peak_rss_kib": 487980,
+  "analysis_seconds": 303.022894529975,
+  "memorization": [
+    {
+      "step": 0,
+      "split": "validation002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 2.6666666666666665,
+        "median": 3.0,
+        "max": 3
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "validation002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 10.958333333333334,
+        "median": 11.0,
+        "max": 15
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 0,
+      "split": "external002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 2.7083333333333335,
+        "median": 3.0,
+        "max": 3
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "external002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 11.083333333333334,
+        "median": 11.0,
+        "max": 14
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 0,
+      "split": "train003",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 3.3333333333333335,
+        "median": 3.0,
+        "max": 4
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "train003",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 15.666666666666666,
+        "median": 15.0,
+        "max": 20
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 0,
+      "split": "validation003",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 2.9166666666666665,
+        "median": 3.0,
+        "max": 4
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "validation003",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 14.541666666666666,
+        "median": 14.0,
+        "max": 21
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    }
+  ],
+  "historical_matches_reproduced": 108,
+  "generated_samples": 120,
+  "checkpoints": {
+    "checkpoints/experiment-003-phase1/best.pt": "7fcba7abbc340851e428bb844b53358631127d56cf01c42efc6250e626a5d9b6",
+    "checkpoints/experiment-003-phase1/final.pt": "7fcba7abbc340851e428bb844b53358631127d56cf01c42efc6250e626a5d9b6",
+    "checkpoints/experiment-003-phase1/latest.pt": "7fcba7abbc340851e428bb844b53358631127d56cf01c42efc6250e626a5d9b6",
+    "checkpoints/experiment-003-phase1/model-00000.pt": "bb339284cfacf244ecffcdb086f51560ba73662d85c94bea5607e21abf18c397",
+    "checkpoints/experiment-003-phase1/model-02500.pt": "2b42e06ddd7069fdeb227fe6e0da90376c7d8164a9f940b6ad6f5a3816eb58b3",
+    "checkpoints/experiment-003-phase1/model-05000.pt": "eed4ccd778da5b6b1fb52cb8796c81d337031427ba55f627d3893e418242bee5",
+    "checkpoints/experiment-003-phase1/model-07500.pt": "683b1eabd1a57972f65d157a411c37149283f1a165fc85c3fdeef424438b238d",
+    "checkpoints/experiment-003-phase1/model-10000.pt": "ca785e293c0cafd894b812797cf7aaa35e0f6dc29441c16949ed1c78af6f1581",
+    "checkpoints/experiment-003-phase1/model-12500.pt": "7ffcae252d9d52d46cac83004fecc2bd5a30bbdf0f706ff603505f673f4a3160",
+    "checkpoints/experiment-003-phase1/model-15000.pt": "4ec268c8da837b50ae0eac666e2304395b7693655177430a3d6a083da3e5037d",
+    "checkpoints/experiment-003-phase1/model-17500.pt": "b52d2aba55037ec04b1b5da8d798f26972889f06f310798b374d2ab842c9bd7e",
+    "checkpoints/experiment-003-phase1/model-20000.pt": "7fcba7abbc340851e428bb844b53358631127d56cf01c42efc6250e626a5d9b6"
+  },
+  "historical_sha256_verified": 26,
+  "holdout_text_loaded": false
+}
