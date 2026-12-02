@@ -1,0 +1,7 @@
+{
+  "reason": "BrokenPipeError",
+  "detail": "[Errno 32] Broken pipe",
+  "last_valid_step": 13500,
+  "elapsed_seconds": 3652.779078136082,
+  "peak_rss_kib": 526984
+}

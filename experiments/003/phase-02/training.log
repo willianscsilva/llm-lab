@@ -1,0 +1,127 @@
+.venv/lib/python3.10/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+Preflight aprovado. Inicialização histórica, corpus e janelas comuns verificados.
+step=0 train4=4.796174 val4=4.807102 minibatch=None tokens/s=0 seconds=7.43
+step=0 train64=4.783942 val64=4.781544 best=0
+step=250 train4=2.561376 val4=2.578234 minibatch=2.6631455421447754 tokens/s=3895 seconds=73.68
+step=500 train4=2.495420 val4=2.517022 minibatch=2.422034502029419 tokens/s=3883 seconds=147.29
+step=500 train64=2.485557 val64=2.503621 best=500
+step=750 train4=2.460103 val4=2.495727 minibatch=2.4662351608276367 tokens/s=3877 seconds=214.09
+step=1000 train4=2.444346 val4=2.476483 minibatch=2.5216240882873535 tokens/s=3879 seconds=287.55
+step=1000 train64=2.439590 val64=2.459659 best=1000
+step=1250 train4=2.405703 val4=2.453572 minibatch=2.4507033824920654 tokens/s=3880 seconds=354.06
+step=1500 train4=2.367649 val4=2.421876 minibatch=2.4137563705444336 tokens/s=3878 seconds=427.69
+step=1500 train64=2.372524 val64=2.398779 best=1500
+step=1750 train4=2.308668 val4=2.362798 minibatch=2.3588833808898926 tokens/s=3968 seconds=483.72
+step=2000 train4=2.229391 val4=2.302282 minibatch=2.3179938793182373 tokens/s=4034 seconds=546.89
+step=2000 train64=2.254836 val64=2.284167 best=2000
+step=2250 train4=2.179123 val4=2.249984 minibatch=2.2750051021575928 tokens/s=4101 seconds=601.51
+step=2500 train4=2.139874 val4=2.214262 minibatch=2.1677823066711426 tokens/s=4104 seconds=670.85
+step=2500 train64=2.169376 val64=2.203536 best=2500
+step=2750 train4=2.107186 val4=2.191369 minibatch=2.3066606521606445 tokens/s=4099 seconds=734.67
+step=3000 train4=2.072377 val4=2.158279 minibatch=2.225632429122925 tokens/s=4095 seconds=805.00
+step=3000 train64=2.102666 val64=2.142715 best=3000
+step=3250 train4=2.041815 val4=2.134249 minibatch=2.1315243244171143 tokens/s=4089 seconds=869.12
+step=3500 train4=2.017197 val4=2.108111 minibatch=2.1256165504455566 tokens/s=4087 seconds=939.66
+step=3500 train64=2.044933 val64=2.092156 best=3500
+step=3750 train4=1.986722 val4=2.086602 minibatch=1.9825254678726196 tokens/s=4083 seconds=1003.66
+step=4000 train4=1.964002 val4=2.074681 minibatch=1.9647573232650757 tokens/s=4081 seconds=1074.25
+step=4000 train64=1.998153 val64=2.051114 best=4000
+step=4250 train4=1.949273 val4=2.054551 minibatch=2.1983935832977295 tokens/s=4076 seconds=1138.82
+step=4500 train4=1.931018 val4=2.040844 minibatch=2.0512306690216064 tokens/s=4075 seconds=1208.94
+step=4500 train64=1.959038 val64=2.017034 best=4500
+step=4750 train4=1.906938 val4=2.025460 minibatch=2.058749198913574 tokens/s=4073 seconds=1272.80
+step=5000 train4=1.892200 val4=2.011394 minibatch=2.0164103507995605 tokens/s=4072 seconds=1343.41
+step=5000 train64=1.920954 val64=1.979292 best=5000
+step=5250 train4=1.879363 val4=1.995692 minibatch=1.9605637788772583 tokens/s=4068 seconds=1407.92
+step=5500 train4=1.858290 val4=1.978760 minibatch=2.1422319412231445 tokens/s=4067 seconds=1478.34
+step=5500 train64=1.889242 val64=1.952427 best=5500
+step=5750 train4=1.858079 val4=1.967063 minibatch=2.0559535026550293 tokens/s=4065 seconds=1542.63
+step=6000 train4=1.838325 val4=1.960013 minibatch=1.9888001680374146 tokens/s=4064 seconds=1613.23
+step=6000 train64=1.862140 val64=1.926190 best=6000
+step=6250 train4=1.823064 val4=1.954090 minibatch=1.8291025161743164 tokens/s=4062 seconds=1677.46
+step=6500 train4=1.815498 val4=1.941710 minibatch=1.83869469165802 tokens/s=4061 seconds=1748.23
+step=6500 train64=1.833557 val64=1.905582 best=6500
+step=6750 train4=1.799642 val4=1.928639 minibatch=1.8636294603347778 tokens/s=4060 seconds=1812.47
+step=7000 train4=1.783370 val4=1.920759 minibatch=2.0088648796081543 tokens/s=4059 seconds=1883.19
+step=7000 train64=1.806080 val64=1.880119 best=7000
+step=7250 train4=1.775142 val4=1.906706 minibatch=1.9596521854400635 tokens/s=4057 seconds=1947.55
+step=7500 train4=1.764777 val4=1.895310 minibatch=1.8781638145446777 tokens/s=4056 seconds=2018.68
+step=7500 train64=1.784196 val64=1.860930 best=7500
+step=7750 train4=1.749387 val4=1.885780 minibatch=1.8354265689849854 tokens/s=4055 seconds=2082.85
+step=8000 train4=1.741425 val4=1.874468 minibatch=1.8449842929840088 tokens/s=4054 seconds=2153.42
+step=8000 train64=1.762552 val64=1.840024 best=8000
+step=8250 train4=1.740158 val4=1.872654 minibatch=1.892907738685608 tokens/s=4054 seconds=2217.33
+step=8500 train4=1.733466 val4=1.861575 minibatch=1.843921422958374 tokens/s=4053 seconds=2288.50
+step=8500 train64=1.744330 val64=1.824376 best=8500
+step=8750 train4=1.722623 val4=1.850888 minibatch=1.89479660987854 tokens/s=4052 seconds=2352.99
+step=9000 train4=1.713348 val4=1.845903 minibatch=1.7359203100204468 tokens/s=4051 seconds=2423.77
+step=9000 train64=1.726479 val64=1.807689 best=9000
+step=9250 train4=1.704669 val4=1.842927 minibatch=1.8368754386901855 tokens/s=4050 seconds=2488.21
+step=9500 train4=1.694794 val4=1.835509 minibatch=1.771134614944458 tokens/s=4049 seconds=2559.17
+step=9500 train64=1.707731 val64=1.792753 best=9500
+step=9750 train4=1.690524 val4=1.833978 minibatch=1.7405060529708862 tokens/s=4048 seconds=2623.62
+step=10000 train4=1.689732 val4=1.828779 minibatch=1.7360782623291016 tokens/s=4047 seconds=2694.61
+step=10000 train64=1.696894 val64=1.779630 best=10000
+step=10250 train4=1.675153 val4=1.824456 minibatch=1.861331582069397 tokens/s=4046 seconds=2759.21
+step=10500 train4=1.670195 val4=1.810894 minibatch=1.8387598991394043 tokens/s=4045 seconds=2830.07
+step=10500 train64=1.676830 val64=1.764766 best=10500
+step=10750 train4=1.669770 val4=1.813218 minibatch=1.8315651416778564 tokens/s=4045 seconds=2894.32
+step=11000 train4=1.663389 val4=1.801695 minibatch=1.6917532682418823 tokens/s=4044 seconds=2965.58
+step=11000 train64=1.664796 val64=1.754968 best=11000
+step=11250 train4=1.655466 val4=1.789730 minibatch=1.9161323308944702 tokens/s=4042 seconds=3030.22
+step=11500 train4=1.650835 val4=1.787607 minibatch=1.7044939994812012 tokens/s=4042 seconds=3100.85
+step=11500 train64=1.653002 val64=1.744338 best=11500
+step=11750 train4=1.642898 val4=1.783076 minibatch=1.6766760349273682 tokens/s=4042 seconds=3164.87
+step=12000 train4=1.632647 val4=1.780640 minibatch=1.7542940378189087 tokens/s=4042 seconds=3235.87
+step=12000 train64=1.640546 val64=1.736074 best=12000
+step=12250 train4=1.632666 val4=1.773319 minibatch=1.7041146755218506 tokens/s=4040 seconds=3300.86
+step=12500 train4=1.626954 val4=1.770782 minibatch=1.6313955783843994 tokens/s=4039 seconds=3372.91
+step=12500 train64=1.628241 val64=1.722724 best=12500
+step=12750 train4=1.622754 val4=1.775047 minibatch=1.7574806213378906 tokens/s=4034 seconds=3440.33
+step=13000 train4=1.621192 val4=1.768962 minibatch=1.589040994644165 tokens/s=4029 seconds=3515.20
+step=13000 train64=1.620313 val64=1.717468 best=13000
+
+Retomada após interrupção da sessão.
+.venv/lib/python3.10/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+Preflight aprovado. Inicialização histórica, corpus e janelas comuns verificados.
+step=13750 train4=1.610427 val4=1.755371 minibatch=1.6892122030258179 tokens/s=4031 seconds=3713.13
+step=14000 train4=1.600997 val4=1.749641 minibatch=1.6819047927856445 tokens/s=4027 seconds=3787.30
+step=14000 train64=1.601409 val64=1.699957 best=14000
+step=14250 train4=1.596702 val4=1.751844 minibatch=1.6868139505386353 tokens/s=4021 seconds=3856.22
+step=14500 train4=1.597177 val4=1.735060 minibatch=1.6845955848693848 tokens/s=4016 seconds=3931.96
+step=14500 train64=1.590821 val64=1.690470 best=14500
+step=14750 train4=1.593125 val4=1.739928 minibatch=1.647750973701477 tokens/s=4011 seconds=4000.72
+step=15000 train4=1.588553 val4=1.739083 minibatch=1.8948379755020142 tokens/s=4007 seconds=4076.09
+step=15000 train64=1.581481 val64=1.682768 best=15000
+step=15250 train4=1.585703 val4=1.735614 minibatch=1.5981487035751343 tokens/s=4002 seconds=4145.03
+step=15500 train4=1.591005 val4=1.730004 minibatch=1.9328536987304688 tokens/s=3998 seconds=4220.62
+step=15500 train64=1.577888 val64=1.678474 best=15500
+step=15750 train4=1.583333 val4=1.723160 minibatch=1.5980180501937866 tokens/s=3994 seconds=4289.37
+step=16000 train4=1.577558 val4=1.724755 minibatch=1.6951618194580078 tokens/s=3990 seconds=4364.52
+step=16000 train64=1.570555 val64=1.671013 best=16000
+step=16250 train4=1.575392 val4=1.723706 minibatch=1.6210886240005493 tokens/s=3985 seconds=4433.87
+step=16500 train4=1.569193 val4=1.719133 minibatch=1.5426937341690063 tokens/s=3982 seconds=4509.21
+step=16500 train64=1.564215 val64=1.668608 best=16500
+step=16750 train4=1.567027 val4=1.708687 minibatch=1.5881946086883545 tokens/s=3978 seconds=4578.00
+step=17000 train4=1.561317 val4=1.722842 minibatch=1.574583649635315 tokens/s=3975 seconds=4653.61
+step=17000 train64=1.557281 val64=1.663221 best=17000
+step=17250 train4=1.554844 val4=1.719192 minibatch=1.8050329685211182 tokens/s=3971 seconds=4722.52
+step=17500 train4=1.551822 val4=1.698682 minibatch=1.7871524095535278 tokens/s=3968 seconds=4798.13
+step=17500 train64=1.548474 val64=1.649842 best=17500
+step=17750 train4=1.550603 val4=1.697398 minibatch=1.7165875434875488 tokens/s=3964 seconds=4867.26
+step=18000 train4=1.545158 val4=1.700684 minibatch=1.5673043727874756 tokens/s=3961 seconds=4942.76
+step=18000 train64=1.543693 val64=1.647546 best=18000
+step=18250 train4=1.544170 val4=1.694583 minibatch=1.4889819622039795 tokens/s=3958 seconds=5012.14
+step=18500 train4=1.538841 val4=1.695694 minibatch=1.6143654584884644 tokens/s=3954 seconds=5088.48
+step=18500 train64=1.539402 val64=1.644958 best=18500
+step=18750 train4=1.543256 val4=1.699344 minibatch=1.6220760345458984 tokens/s=3951 seconds=5157.31
+step=19000 train4=1.533836 val4=1.688195 minibatch=1.7227259874343872 tokens/s=3949 seconds=5232.52
+step=19000 train64=1.534665 val64=1.643298 best=19000
+step=19250 train4=1.533287 val4=1.691856 minibatch=1.5426502227783203 tokens/s=3946 seconds=5301.30
+step=19500 train4=1.529897 val4=1.684253 minibatch=1.6642080545425415 tokens/s=3944 seconds=5376.65
+step=19500 train64=1.528290 val64=1.636541 best=19500
+step=19750 train4=1.529671 val4=1.680666 minibatch=1.5694830417633057 tokens/s=3942 seconds=5444.94
+step=20000 train4=1.520866 val4=1.682872 minibatch=1.6780368089675903 tokens/s=3939 seconds=5520.51
+step=20000 train64=1.523790 val64=1.630293 best=20000
