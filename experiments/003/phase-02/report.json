@@ -1,0 +1,211 @@
+{
+  "reason": "budget_complete",
+  "last_valid_step": 20000,
+  "best": {
+    "step": 20000,
+    "loss": 1.6302933059632778
+  },
+  "elapsed_seconds": 5520.630200829008,
+  "update_seconds": 5199.298186732456,
+  "peak_rss_kib": 526116,
+  "analysis_seconds": 300.68790217803326,
+  "memorization": [
+    {
+      "step": 0,
+      "split": "validation002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 2.6666666666666665,
+        "median": 3.0,
+        "max": 3
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "validation002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 11.958333333333334,
+        "median": 11.5,
+        "max": 18
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 0,
+      "split": "external002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 2.7083333333333335,
+        "median": 3.0,
+        "max": 3
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "external002",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 11.666666666666666,
+        "median": 11.5,
+        "max": 14
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 0,
+      "split": "train003-phase2",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 3.3333333333333335,
+        "median": 3.0,
+        "max": 4
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "train003-phase2",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 17.416666666666668,
+        "median": 17.5,
+        "max": 22
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 0,
+      "split": "validation003",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 2.9166666666666665,
+        "median": 3.0,
+        "max": 4
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    },
+    {
+      "step": 20000,
+      "split": "validation003",
+      "samples": 24,
+      "longest_chars": {
+        "mean": 14.833333333333334,
+        "median": 15.0,
+        "max": 18
+      },
+      "covered_fraction_32": {
+        "mean": 0.0,
+        "median": 0.0,
+        "max": 0.0
+      }
+    }
+  ],
+  "memorization_common_train": {
+    "phase1": [
+      {
+        "step": 20000,
+        "split": "train003-phase1",
+        "samples": 24,
+        "longest_chars": {
+          "mean": 15.666666666666666,
+          "median": 15.0,
+          "max": 20
+        },
+        "covered_fraction_32": {
+          "mean": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      }
+    ],
+    "phase2": [
+      {
+        "step": 20000,
+        "split": "train003-phase1",
+        "samples": 24,
+        "longest_chars": {
+          "mean": 16.791666666666668,
+          "median": 17.0,
+          "max": 21
+        },
+        "covered_fraction_32": {
+          "mean": 0.0,
+          "median": 0.0,
+          "max": 0.0
+        }
+      }
+    ]
+  },
+  "initial_samples_identical": 32,
+  "initial_context_identical": true,
+  "initial_losses_identical": 4,
+  "generated_samples": 120,
+  "checkpoints": {
+    "checkpoints/experiment-003-phase2/best.pt": "5fe486a49a782d5a4dad53102679561be68a6c2859826195bba557a846578d6d",
+    "checkpoints/experiment-003-phase2/final.pt": "5fe486a49a782d5a4dad53102679561be68a6c2859826195bba557a846578d6d",
+    "checkpoints/experiment-003-phase2/latest.pt": "5fe486a49a782d5a4dad53102679561be68a6c2859826195bba557a846578d6d",
+    "checkpoints/experiment-003-phase2/model-00000.pt": "55a35023f38ba33a2742037cda978fddab50fbb080e2b186240b4da3345730b0",
+    "checkpoints/experiment-003-phase2/model-02500.pt": "8099f64491bacb3e9d4276c64c81a7ea4a29e89c37049c494e79ca414498ba72",
+    "checkpoints/experiment-003-phase2/model-05000.pt": "822d6dede27710e60af0ace33dce0c7ef40a2e23b70aef9d27597daaf4e3f0f0",
+    "checkpoints/experiment-003-phase2/model-07500.pt": "94c9f5c3ffe8c06c12beeabb91e8644f3f051ff2c86fc8ece798b1658570cac8",
+    "checkpoints/experiment-003-phase2/model-10000.pt": "34baba57da1d0aab76feabb0237f319cf1bcf18b73b3246fceca8b1214c9ff12",
+    "checkpoints/experiment-003-phase2/model-12500.pt": "114a26db81a193e4e27f0624912d6fc5ed5a9b676448717be220e7e90e0d61f4",
+    "checkpoints/experiment-003-phase2/model-15000.pt": "536d9b4a93091b9cc3bbad7d768e018f838e7f28fef4a23b4e39b96922e5327c",
+    "checkpoints/experiment-003-phase2/model-17500.pt": "f4ae517da70e7b84f4732bfa20f16e17eb447290307012abedeeae8bf771575a",
+    "checkpoints/experiment-003-phase2/model-20000.pt": "5fe486a49a782d5a4dad53102679561be68a6c2859826195bba557a846578d6d"
+  },
+  "historical_sha256_verified": 38,
+  "holdout_text_loaded": false,
+  "training_resources": {
+    "segments": {
+      "training-time.txt": {
+        "wall_seconds": 3667.0,
+        "peak_rss_kib": 526984
+      },
+      "resume-time.txt": {
+        "wall_seconds": 1878.23,
+        "peak_rss_kib": 526116
+      }
+    },
+    "wall_seconds": 5545.23,
+    "peak_rss_kib": 526984
+  },
+  "interruption": {
+    "reason": "BrokenPipeError",
+    "detail": "[Errno 32] Broken pipe",
+    "last_valid_step": 13500,
+    "elapsed_seconds": 3652.779078136082,
+    "peak_rss_kib": 526984
+  }
+}

@@ -1,0 +1,122 @@
+.venv/lib/python3.10/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+test_fixed_vocabulary_order_and_windows (test_corpus_manifest.ManifestTests) ... ok
+test_holdout_isolated_even_under_alias (test_corpus_manifest.ManifestTests) ... ok
+test_manifest_hash_common_validation_and_nesting (test_corpus_manifest.ManifestTests) ... ok
+test_missing_and_changed_content (test_corpus_manifest.ManifestTests) ... ok
+test_rejects_document_shorter_than_context_plus_target (test_corpus_manifest.ManifestTests) ... ok
+test_resume_rejects_other_phase_or_changed_vocabulary_before_model (test_corpus_manifest.ManifestTests) ... ok
+test_training_entry_uses_the_fixed_model_config (test_corpus_manifest.ManifestTests) ... ok
+test_validation_command_has_no_training_entry_point (test_corpus_manifest.ManifestTests) ... ok
+test_vocabulary_lock_prevents_silent_reordering (test_corpus_manifest.ManifestTests) ... ok
+test_wrong_length (test_corpus_manifest.ManifestTests) ... ok
+test_restores_original_mode_on_exception (test_train.EvaluateTests) ... ok
+test_uses_eval_mode_and_restores_original_mode (test_train.EvaluateTests) ... ok
+test_accepts_legacy_and_explicit_modes (test_train.FingerprintTests) ... ok
+test_rejects_changed_hash_in_same_mode (test_train.FingerprintTests) ... ok
+test_rejects_wrong_or_ambiguous_mode (test_train.FingerprintTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.159s
+
+OK
+test_cache_resume_integrity_and_limits (test_preparation.PreparationTests) ... ok
+test_deterministic_cumulative_disjoint_work_groups (test_preparation.PreparationTests) ... ok
+test_exact_near_and_protection (test_preparation.PreparationTests) ... ok
+test_html_keeps_prose (test_preparation.PreparationTests) ... ok
+test_license (test_preparation.PreparationTests) ... ok
+test_nfc_and_paragraphs (test_preparation.PreparationTests) ... ok
+test_robots_disallow_prevents_content_fetch (test_preparation.PreparationTests) ... ok
+test_unknown (test_preparation.PreparationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.046s
+
+OK
+.venv/lib/python3.10/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+test_best_remains_when_latest_is_replaced (test_phase04.PhaseFourTests) ... ok
+test_evaluation_restores_mode_and_rng_in_success_and_failure (test_phase04.PhaseFourTests) ... ok
+test_historical_resume_two_updates_equal_to_original (test_phase04.PhaseFourTests) ... ok
+test_non_finite_loss_does_not_update_weights (test_phase04.PhaseFourTests) ... ok
+test_overfit_increments_resets_and_stops (test_phase04.PhaseFourTests) ... ok
+test_significant_reference_accumulates_and_times_out (test_phase04.PhaseFourTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 14.676s
+
+OK
+.venv/lib/python3.10/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+test_continuous_and_resume (test_executor.ExecutorTests) ... step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=1584 seconds=0.10
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=1627 seconds=0.29
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=1621 seconds=0.67
+step=3 train64=2.000000 val64=2.000000 best=0
+step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=1763 seconds=0.09
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=1705 seconds=2.28
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=1684 seconds=3.48
+step=3 train64=2.000000 val64=2.000000 best=0
+ok
+test_existing_destination_is_rejected_without_writes (test_executor.ExecutorTests) ... ok
+test_holdout_and_document_windows (test_executor.ExecutorTests) ... ok
+test_initialization_and_fixed_vocabulary (test_executor.ExecutorTests) ... ok
+test_minimum_and_nonfinite_guards (test_executor.ExecutorTests) ... ok
+test_original_updates_and_rng_preserving_evaluation (test_executor.ExecutorTests) ... ok
+test_exact_case_sensitive_and_across_documents (test_memorization.MemorizationTests) ... ok
+test_random_small_examples_and_union_of_coverage (test_memorization.MemorizationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 8.260s
+
+OK
+.venv/lib/python3.10/site-packages/torch/_subclasses/functional_tensor.py:368: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:84.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+test_deterministic_resume_after_interruption (test_phase2.Phase2Tests) ... step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=1598 seconds=0.13
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=1524 seconds=0.59
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=1618 seconds=0.73
+step=3 train64=2.000000 val64=2.000000 best=0
+step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=1773 seconds=0.10
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=1605 seconds=1.69
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=1637 seconds=2.53
+step=3 train64=2.000000 val64=2.000000 best=0
+ok
+test_historical_hashes_and_existing_destination (test_phase2.Phase2Tests) ... ok
+test_publication_interruptions_recover_best_without_aliases (test_phase2.Phase2Tests) ... Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00003.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00003.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00003.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+ok
+test_real_validation_windows_and_holdout (test_phase2.Phase2Tests) ... ok
+test_shared_evaluation_prompts_and_rng_equal (test_phase2.Phase2Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 12.320s
+
+OK
