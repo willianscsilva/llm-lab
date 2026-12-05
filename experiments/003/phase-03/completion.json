@@ -1,0 +1,11 @@
+{
+  "reason": "budget_complete",
+  "last_valid_step": 20000,
+  "best": {
+    "step": 20000,
+    "loss": 1.629401657730341
+  },
+  "elapsed_seconds": 5592.477662541089,
+  "update_seconds": 5273.813178618555,
+  "peak_rss_kib": 575152
+}

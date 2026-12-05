@@ -1,0 +1,207 @@
+step,length,seed,temperature,prompt,split,longest_chars,document,longest_text,covered_fraction_32
+0,200,42,0.8,A manhã,train003-phase3,3,wb-f0aa474db900ce1c56e1,  5,0.0
+0,200,42,0.8,Era uma vez,train003-phase3,3,wb-f0aa474db900ce1c56e1,  5,0.0
+0,200,42,0.8,O homem,train003-phase3,3,wb-f0aa474db900ce1c56e1,  5,0.0
+0,200,42,0.8,Na cidade,train003-phase3,3,wp-40bbe2aed27a06fd377e,"24""",0.0
+0,200,42,0.8,A ciência,train003-phase3,3,wp-9a074918f61b7a7a3027,(Ra,0.0
+0,200,42,0.8,O Brasil,train003-phase3,3,wp-6c9846c809ddbb1bc118,"""sa",0.0
+0,200,42,0.8,A história,train003-phase3,3,wp-005c1e09d35595b266bb,vân,0.0
+0,200,42,0.8,A tecnologia,train003-phase3,3,wp-40bbe2aed27a06fd377e,"24""",0.0
+0,200,123,0.8,A manhã,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,123,0.8,Era uma vez,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,123,0.8,O homem,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,123,0.8,Na cidade,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,123,0.8,A ciência,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,123,0.8,O Brasil,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,123,0.8,A história,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,123,0.8,A tecnologia,train003-phase3,4,wp-6292a922ab5cb491c0c5,wart,0.0
+0,200,2026,0.8,A manhã,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+0,200,2026,0.8,Era uma vez,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+0,200,2026,0.8,O homem,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+0,200,2026,0.8,Na cidade,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+0,200,2026,0.8,A ciência,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+0,200,2026,0.8,O Brasil,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+0,200,2026,0.8,A história,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+0,200,2026,0.8,A tecnologia,train003-phase3,4,wp-44f3e6045b10e7c5d130,(val,0.0
+20000,200,42,0.8,A manhã,train003-phase3,20,wp-fb59657abfe90cf936d9, entre a população d,0.0
+20000,200,42,0.8,Era uma vez,train003-phase3,16,wp-d979558d7104fe9b1949,er os conceitos ,0.0
+20000,200,42,0.8,O homem,train003-phase3,17,wp-8bd2c56cecedaa308c87, da liberação de ,0.0
+20000,200,42,0.8,Na cidade,train003-phase3,20,wp-6f7265f265efd6ce6761,ino da Independência,0.0
+20000,200,42,0.8,A ciência,train003-phase3,20,wp-6f7265f265efd6ce6761,ino da Independência,0.0
+20000,200,42,0.8,O Brasil,train003-phase3,14,wp-64e737ebab25b20dc663,e no estado e ,0.0
+20000,200,42,0.8,A história,train003-phase3,16,wp-97f63875b11974c242a8,ira de Francisco,0.0
+20000,200,42,0.8,A tecnologia,train003-phase3,15,wp-ba41c435e5863da02c8b, de água que a ,0.0
+20000,200,123,0.8,A manhã,train003-phase3,19,wp-de3190e1d2da03cd48df, da resistência ao ,0.0
+20000,200,123,0.8,Era uma vez,train003-phase3,17,wp-258def756503e9524b73, por determinada ,0.0
+20000,200,123,0.8,O homem,train003-phase3,15,pg-62525,e geral que os ,0.0
+20000,200,123,0.8,Na cidade,train003-phase3,15,wp-308f00abb19b7d578d5f, ser importante,0.0
+20000,200,123,0.8,A ciência,train003-phase3,15,wp-308f00abb19b7d578d5f, ser importante,0.0
+20000,200,123,0.8,O Brasil,train003-phase3,19,wp-29442589ef2d7114305a,o Brasil com sua co,0.0
+20000,200,123,0.8,A história,train003-phase3,18,wp-36ce987c95510ab7e1d3,rincipal constitui,0.0
+20000,200,123,0.8,A tecnologia,train003-phase3,18,wp-37d4b1818dc8e60f4fce, por determinado e,0.0
+20000,200,2026,0.8,A manhã,train003-phase3,18,wp-9853359610e2fa5fd4c6,s expedições para ,0.0
+20000,200,2026,0.8,Era uma vez,train003-phase3,17,wp-40240e30e157f4245e17,to de processos d,0.0
+20000,200,2026,0.8,O homem,train003-phase3,19,wp-c42a9c7352a88682a64c, proprietários que ,0.0
+20000,200,2026,0.8,Na cidade,train003-phase3,15,wp-482cfd92d31f34e48fc2,s em objetivos ,0.0
+20000,200,2026,0.8,A ciência,train003-phase3,16,wp-176cb939bb2ee9d29d6f, mais político d,0.0
+20000,200,2026,0.8,O Brasil,train003-phase3,17,wp-17297ecad656b1c61444,s e conceitos da ,0.0
+20000,200,2026,0.8,A história,train003-phase3,18,wp-05c944cbd1d0b5baaf54,"s brasileiros.
+
+O ",0.0
+20000,200,2026,0.8,A tecnologia,train003-phase3,18,wp-9fbc8937c227f95b1db8,"os diferentes.
+
+O ",0.0
+0,200,42,0.8,A manhã,validation003,2,wp-e776d3e9baf38b078af6,íc,0.0
+0,200,42,0.8,Era uma vez,validation003,3,wp-f372cb3996c2d2174b2b,"TS,",0.0
+0,200,42,0.8,O homem,validation003,2,wp-e776d3e9baf38b078af6,íc,0.0
+0,200,42,0.8,Na cidade,validation003,3,wp-ac5c21d409d16fc5c109,"24""",0.0
+0,200,42,0.8,A ciência,validation003,2,wp-e776d3e9baf38b078af6,ch,0.0
+0,200,42,0.8,O Brasil,validation003,3,wb-f6053014207bce96e037,Cob,0.0
+0,200,42,0.8,A história,validation003,3,wp-6e68cd546bc8c1e63cc3,vân,0.0
+0,200,42,0.8,A tecnologia,validation003,3,wp-ac5c21d409d16fc5c109,"24""",0.0
+0,200,123,0.8,A manhã,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,123,0.8,Era uma vez,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,123,0.8,O homem,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,123,0.8,Na cidade,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,123,0.8,A ciência,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,123,0.8,O Brasil,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,123,0.8,A história,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,123,0.8,A tecnologia,validation003,3,wp-e776d3e9baf38b078af6,art,0.0
+0,200,2026,0.8,A manhã,validation003,3,wp-559acce11e047511dece,val,0.0
+0,200,2026,0.8,Era uma vez,validation003,3,wp-559acce11e047511dece,val,0.0
+0,200,2026,0.8,O homem,validation003,3,wp-559acce11e047511dece,val,0.0
+0,200,2026,0.8,Na cidade,validation003,3,wp-559acce11e047511dece,val,0.0
+0,200,2026,0.8,A ciência,validation003,3,wp-559acce11e047511dece,val,0.0
+0,200,2026,0.8,O Brasil,validation003,3,wp-559acce11e047511dece,val,0.0
+0,200,2026,0.8,A história,validation003,4,wb-2de2cf600ae50733e9b3, (OI,0.0
+0,200,2026,0.8,A tecnologia,validation003,3,wp-559acce11e047511dece,val,0.0
+20000,200,42,0.8,A manhã,validation003,16,wp-ef913bc48ad4e64035da,re a população d,0.0
+20000,200,42,0.8,Era uma vez,validation003,12,wb-0131bd108e267140f2c0,os portugues,0.0
+20000,200,42,0.8,O homem,validation003,14,pg-62896, expressão de ,0.0
+20000,200,42,0.8,Na cidade,validation003,18,wp-ae019b4271a0f81e9a70,o da Independência,0.0
+20000,200,42,0.8,A ciência,validation003,18,wp-ae019b4271a0f81e9a70,o da Independência,0.0
+20000,200,42,0.8,O Brasil,validation003,12,wp-6e68cd546bc8c1e63cc3,e no estado ,0.0
+20000,200,42,0.8,A história,validation003,13,wp-0a848ee4965debd01ec5,s do sistema ,0.0
+20000,200,42,0.8,A tecnologia,validation003,13,wp-b0256140264a62a3ab95,ância de água,0.0
+20000,200,123,0.8,A manhã,validation003,16,wp-32fd9852d525438953b6, das províncias ,0.0
+20000,200,123,0.8,Era uma vez,validation003,17,wp-12220b51c49e31e5cd0a, é um movimento d,0.0
+20000,200,123,0.8,O homem,validation003,14,wp-54f821f7c32a31a3f2c9, partir de um ,0.0
+20000,200,123,0.8,Na cidade,validation003,14,wb-f26110eb02cacc520b66,o Brasil de 18,0.0
+20000,200,123,0.8,A ciência,validation003,14,wb-f26110eb02cacc520b66,o Brasil de 18,0.0
+20000,200,123,0.8,O Brasil,validation003,13,wp-7331c187560de9735987,o Brasil com ,0.0
+20000,200,123,0.8,A história,validation003,17,wp-12220b51c49e31e5cd0a, é um movimento d,0.0
+20000,200,123,0.8,A tecnologia,validation003,17,wp-12220b51c49e31e5cd0a, é um movimento d,0.0
+20000,200,2026,0.8,A manhã,validation003,16,wp-fa84b57f7fa16a4953d7,o da expressão p,0.0
+20000,200,2026,0.8,Era uma vez,validation003,14,pg-62896,tamente com a ,0.0
+20000,200,2026,0.8,O homem,validation003,22,wp-010aa3622542ee03b313,ação de proprietários ,0.0
+20000,200,2026,0.8,Na cidade,validation003,12,wp-b0256140264a62a3ab95, objetivos d,0.0
+20000,200,2026,0.8,A ciência,validation003,13,wp-b797a0ad06e0cce74e2d,s diferentes ,0.0
+20000,200,2026,0.8,O Brasil,validation003,14,wp-32fd9852d525438953b6,a política do ,0.0
+20000,200,2026,0.8,A história,validation003,16,wp-8e8ab7592998d7d3f326," brasileiros.
+
+O",0.0
+20000,200,2026,0.8,A tecnologia,validation003,15,wb-decec99adcd691998aea,"s diferentes.
+
+",0.0
+0,200,42,0.8,A manhã,validation002,2,validation/a-chinela-turca.txt,Ne,0.0
+0,200,42,0.8,Era uma vez,validation002,2,validation/a-chinela-turca.txt,"0,",0.0
+0,200,42,0.8,O homem,validation002,2,validation/a-chinela-turca.txt,Ne,0.0
+0,200,42,0.8,Na cidade,validation002,2,validation/a-chinela-turca.txt,o!,0.0
+0,200,42,0.8,A ciência,validation002,2,validation/a-chinela-turca.txt,"0,",0.0
+0,200,42,0.8,O Brasil,validation002,2,validation/a-chinela-turca.txt,sa,0.0
+0,200,42,0.8,A história,validation002,2,validation/a-chinela-turca.txt,Pe,0.0
+0,200,42,0.8,A tecnologia,validation002,2,validation/a-chinela-turca.txt,"0,",0.0
+0,200,123,0.8,A manhã,validation002,3,validation/a-chinela-turca.txt,e..,0.0
+0,200,123,0.8,Era uma vez,validation002,3,validation/a-chinela-turca.txt, mã,0.0
+0,200,123,0.8,O homem,validation002,3,validation/a-chinela-turca.txt,e..,0.0
+0,200,123,0.8,Na cidade,validation002,3,validation/a-chinela-turca.txt,art,0.0
+0,200,123,0.8,A ciência,validation002,3,validation/a-chinela-turca.txt,art,0.0
+0,200,123,0.8,O Brasil,validation002,3,validation/a-chinela-turca.txt,art,0.0
+0,200,123,0.8,A história,validation002,3,validation/a-chinela-turca.txt,e..,0.0
+0,200,123,0.8,A tecnologia,validation002,3,validation/a-chinela-turca.txt, mã,0.0
+0,200,2026,0.8,A manhã,validation002,3,validation/a-chinela-turca.txt,val,0.0
+0,200,2026,0.8,Era uma vez,validation002,3,validation/a-chinela-turca.txt,sca,0.0
+0,200,2026,0.8,O homem,validation002,3,validation/a-chinela-turca.txt,val,0.0
+0,200,2026,0.8,Na cidade,validation002,3,validation/a-chinela-turca.txt,val,0.0
+0,200,2026,0.8,A ciência,validation002,3,validation/a-chinela-turca.txt,val,0.0
+0,200,2026,0.8,O Brasil,validation002,3,validation/a-chinela-turca.txt,val,0.0
+0,200,2026,0.8,A história,validation002,3,validation/a-chinela-turca.txt,val,0.0
+0,200,2026,0.8,A tecnologia,validation002,3,validation/a-chinela-turca.txt,val,0.0
+20000,200,42,0.8,A manhã,validation002,10,validation/a-chinela-turca.txt,"ovimento, ",0.0
+20000,200,42,0.8,Era uma vez,validation002,10,validation/a-chinela-turca.txt,o salão da,0.0
+20000,200,42,0.8,O homem,validation002,15,validation/a-chinela-turca.txt,a expressão de ,0.0
+20000,200,42,0.8,Na cidade,validation002,9,validation/a-chinela-turca.txt,mente pre,0.0
+20000,200,42,0.8,A ciência,validation002,9,validation/a-chinela-turca.txt,mente pre,0.0
+20000,200,42,0.8,O Brasil,validation002,9,validation/a-chinela-turca.txt,e importa,0.0
+20000,200,42,0.8,A história,validation002,12,validation/o-annel-de-polycrates.txt,ntenções div,0.0
+20000,200,42,0.8,A tecnologia,validation002,9,validation/a-chinela-turca.txt,mente pre,0.0
+20000,200,123,0.8,A manhã,validation002,12,validation/o-espelho.txt,"idos, nunca ",0.0
+20000,200,123,0.8,Era uma vez,validation002,11,validation/a-chinela-turca.txt,m movimento,0.0
+20000,200,123,0.8,O homem,validation002,10,validation/a-chinela-turca.txt, tempo de ,0.0
+20000,200,123,0.8,Na cidade,validation002,9,validation/a-chinela-turca.txt,ram para ,0.0
+20000,200,123,0.8,A ciência,validation002,9,validation/a-chinela-turca.txt,ram para ,0.0
+20000,200,123,0.8,O Brasil,validation002,10,validation/a-chinela-turca.txt,s estavam ,0.0
+20000,200,123,0.8,A história,validation002,11,validation/a-chinela-turca.txt,m movimento,0.0
+20000,200,123,0.8,A tecnologia,validation002,11,validation/a-chinela-turca.txt,m movimento,0.0
+20000,200,2026,0.8,A manhã,validation002,12,validation/a-chinela-turca.txt,a expressão ,0.0
+20000,200,2026,0.8,Era uma vez,validation002,11,validation/o-espelho.txt,ente com a ,0.0
+20000,200,2026,0.8,O homem,validation002,9,validation/a-chinela-turca.txt,riedade d,0.0
+20000,200,2026,0.8,Na cidade,validation002,9,validation/o-annel-de-polycrates.txt,idade da ,0.0
+20000,200,2026,0.8,A ciência,validation002,12,validation/o-espelho.txt, movimento p,0.0
+20000,200,2026,0.8,O Brasil,validation002,11,validation/a-chinela-turca.txt,s algumas s,0.0
+20000,200,2026,0.8,A história,validation002,8,validation/o-annel-de-polycrates.txt,o palavr,0.0
+20000,200,2026,0.8,A tecnologia,validation002,9,validation/a-chinela-turca.txt,estamento,0.0
+0,200,42,0.8,A manhã,external002,2,parte-1-capitulo-1.txt,y-,0.0
+0,200,42,0.8,Era uma vez,external002,2,parte-1-capitulo-1.txt,"0,",0.0
+0,200,42,0.8,O homem,external002,2,parte-1-capitulo-1.txt,y-,0.0
+0,200,42,0.8,Na cidade,external002,3,parte-1-capitulo-1.txt,y-g,0.0
+0,200,42,0.8,A ciência,external002,2,parte-1-capitulo-1.txt,"0,",0.0
+0,200,42,0.8,O Brasil,external002,2,parte-1-capitulo-1.txt,-g,0.0
+0,200,42,0.8,A história,external002,2,parte-1-capitulo-1.txt,y-,0.0
+0,200,42,0.8,A tecnologia,external002,2,parte-1-capitulo-1.txt,"0,",0.0
+0,200,123,0.8,A manhã,external002,3,parte-1-capitulo-1.txt,e..,0.0
+0,200,123,0.8,Era uma vez,external002,3,parte-1-capitulo-1.txt,E m,0.0
+0,200,123,0.8,O homem,external002,3,parte-1-capitulo-1.txt,e..,0.0
+0,200,123,0.8,Na cidade,external002,3,parte-1-capitulo-1.txt,art,0.0
+0,200,123,0.8,A ciência,external002,3,parte-1-capitulo-1.txt,art,0.0
+0,200,123,0.8,O Brasil,external002,3,parte-1-capitulo-1.txt,E m,0.0
+0,200,123,0.8,A história,external002,3,parte-1-capitulo-1.txt,e..,0.0
+0,200,123,0.8,A tecnologia,external002,3,parte-1-capitulo-1.txt, mã,0.0
+0,200,2026,0.8,A manhã,external002,3,parte-1-capitulo-1.txt,"o
+G",0.0
+0,200,2026,0.8,Era uma vez,external002,3,parte-1-capitulo-1.txt,sca,0.0
+0,200,2026,0.8,O homem,external002,3,parte-1-capitulo-1.txt,"o
+G",0.0
+0,200,2026,0.8,Na cidade,external002,3,parte-1-capitulo-1.txt,"o
+G",0.0
+0,200,2026,0.8,A ciência,external002,3,parte-1-capitulo-1.txt,"o
+G",0.0
+0,200,2026,0.8,O Brasil,external002,3,parte-1-capitulo-1.txt,"o
+G",0.0
+0,200,2026,0.8,A história,external002,3,parte-1-capitulo-1.txt,"o
+G",0.0
+0,200,2026,0.8,A tecnologia,external002,3,parte-1-capitulo-1.txt,  Q,0.0
+20000,200,42,0.8,A manhã,external002,10,parte-2-capitulo-1.txt, que mais ,0.0
+20000,200,42,0.8,Era uma vez,external002,11,parte-2-capitulo-1.txt,ra a festa ,0.0
+20000,200,42,0.8,O homem,external002,13,parte-1-capitulo-1.txt, a expressão ,0.0
+20000,200,42,0.8,Na cidade,external002,9,parte-1-capitulo-1.txt,mento de ,0.0
+20000,200,42,0.8,A ciência,external002,9,parte-1-capitulo-1.txt,mento de ,0.0
+20000,200,42,0.8,O Brasil,external002,11,parte-2-capitulo-1.txt, tempo que ,0.0
+20000,200,42,0.8,A história,external002,12,parte-3-capitulo-1.txt,s divididos ,0.0
+20000,200,42,0.8,A tecnologia,external002,8,parte-1-capitulo-1.txt,a que a ,0.0
+20000,200,123,0.8,A manhã,external002,11,parte-1-capitulo-1.txt, importante,0.0
+20000,200,123,0.8,Era uma vez,external002,12,parte-3-capitulo-1.txt, movimento d,0.0
+20000,200,123,0.8,O homem,external002,13,parte-3-capitulo-1.txt, para a sua s,0.0
+20000,200,123,0.8,Na cidade,external002,11,parte-1-capitulo-1.txt, importante,0.0
+20000,200,123,0.8,A ciência,external002,11,parte-1-capitulo-1.txt, importante,0.0
+20000,200,123,0.8,O Brasil,external002,11,parte-1-capitulo-1.txt,as estavam ,0.0
+20000,200,123,0.8,A história,external002,13,parte-3-capitulo-1.txt, para a sua s,0.0
+20000,200,123,0.8,A tecnologia,external002,12,parte-1-capitulo-1.txt, determinado,0.0
+20000,200,2026,0.8,A manhã,external002,14,parte-3-capitulo-1.txt,o da expressão,0.0
+20000,200,2026,0.8,Era uma vez,external002,9,parte-1-capitulo-1.txt,stamente ,0.0
+20000,200,2026,0.8,O homem,external002,16,parte-2-capitulo-1.txt, propriedade de ,0.0
+20000,200,2026,0.8,Na cidade,external002,10,parte-1-capitulo-1.txt,ca de Port,0.0
+20000,200,2026,0.8,A ciência,external002,11,parte-3-capitulo-1.txt, movimento ,0.0
+20000,200,2026,0.8,O Brasil,external002,10,parte-1-capitulo-1.txt,s algumas ,0.0
+20000,200,2026,0.8,A história,external002,11,parte-1-capitulo-1.txt, brasileiro,0.0
+20000,200,2026,0.8,A tecnologia,external002,15,parte-3-capitulo-1.txt,s propriedades ,0.0

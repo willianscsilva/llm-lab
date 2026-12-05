@@ -1,0 +1,79 @@
+phase,step,length,seed,temperature,prompt,split,longest_chars,document,longest_text,covered_fraction_32
+phase1,20000,200,42,0.8,A manhã,train003-phase1,15,wp-5f1d6af0e31c5eb5de81,r distância de ,0.0
+phase1,20000,200,42,0.8,Era uma vez,train003-phase1,15,wp-5f1d6af0e31c5eb5de81,r distância de ,0.0
+phase1,20000,200,42,0.8,O homem,train003-phase1,16,exp002-d-benedicta, interiormente a,0.0
+phase1,20000,200,42,0.8,Na cidade,train003-phase1,17,exp002-iracema,todo o tempo que ,0.0
+phase1,20000,200,42,0.8,A ciência,train003-phase1,14,wp-0437f49de30ca141672a,. A população ,0.0
+phase1,20000,200,42,0.8,O Brasil,train003-phase1,14,wp-8774772406332d9b2776,ado do Brasil ,0.0
+phase1,20000,200,42,0.8,A história,train003-phase1,19,wp-9a5a63f41d9696d9a474, a apresentação de ,0.0
+phase1,20000,200,42,0.8,A tecnologia,train003-phase1,14,wp-020b39b79d923de986c9,xperimento de ,0.0
+phase1,20000,200,123,0.8,A manhã,train003-phase1,16,wp-9853359610e2fa5fd4c6, do Brasil em 19,0.0
+phase1,20000,200,123,0.8,Era uma vez,train003-phase1,15,wp-34c3b8b777285a1cce02,", no Brasil, de",0.0
+phase1,20000,200,123,0.8,O homem,train003-phase1,16,wp-d20afde01e1209c99f02,o a partir do ca,0.0
+phase1,20000,200,123,0.8,Na cidade,train003-phase1,17,wp-e473f4345a01102efb9f,o do Brasil de 18,0.0
+phase1,20000,200,123,0.8,A ciência,train003-phase1,17,wp-e473f4345a01102efb9f,o do Brasil de 18,0.0
+phase1,20000,200,123,0.8,O Brasil,train003-phase1,15,wp-3f13738ac70dfb633b51,iversidade de A,0.0
+phase1,20000,200,123,0.8,A história,train003-phase1,14,wp-5ef6232be6bef7ee795d,te de verdade ,0.0
+phase1,20000,200,123,0.8,A tecnologia,train003-phase1,16,wp-8774772406332d9b2776,o do Brasil em 1,0.0
+phase1,20000,200,2026,0.8,A manhã,train003-phase1,17,wp-5416f9efc622e2f260a2,a tecnologia para,0.0
+phase1,20000,200,2026,0.8,Era uma vez,train003-phase1,20,wp-34c3b8b777285a1cce02, principalmente do s,0.0
+phase1,20000,200,2026,0.8,O homem,train003-phase1,15,exp002-o-alienista,ensivelmente de,0.0
+phase1,20000,200,2026,0.8,Na cidade,train003-phase1,15,wp-51aa6b4953dd45f0be5e,se instrumento ,0.0
+phase1,20000,200,2026,0.8,A ciência,train003-phase1,15,wp-1481950b702c4809e837,spanha durante ,0.0
+phase1,20000,200,2026,0.8,O Brasil,train003-phase1,15,wp-f43e8447e814c36547bf, e a função da ,0.0
+phase1,20000,200,2026,0.8,A história,train003-phase1,14,wp-d1bd20deb523164957b2, alguma forma ,0.0
+phase1,20000,200,2026,0.8,A tecnologia,train003-phase1,15,wp-2ec460a143fc0e1da168, pelo Exército ,0.0
+phase2,20000,200,42,0.8,A manhã,train003-phase1,17,wp-66bfca99238256fe933c, do compositor e ,0.0
+phase2,20000,200,42,0.8,Era uma vez,train003-phase1,20,exp002-o-emprestimo, a representação de ,0.0
+phase2,20000,200,42,0.8,O homem,train003-phase1,14,wp-0d47555fa9d831968a3a,tro do sistema,0.0
+phase2,20000,200,42,0.8,Na cidade,train003-phase1,20,wp-96bdc59056bf6afb09d8, a transformação do ,0.0
+phase2,20000,200,42,0.8,A ciência,train003-phase1,14,wp-9004e3d403b5525843d9,itivamente da ,0.0
+phase2,20000,200,42,0.8,O Brasil,train003-phase1,19,wp-9a5a63f41d9696d9a474, a apresentação de ,0.0
+phase2,20000,200,42,0.8,A história,train003-phase1,14,pg-68541, no estabeleci,0.0
+phase2,20000,200,42,0.8,A tecnologia,train003-phase1,17,wp-66bfca99238256fe933c, do compositor e ,0.0
+phase2,20000,200,123,0.8,A manhã,train003-phase1,19,pg-67780,s em um momento de ,0.0
+phase2,20000,200,123,0.8,Era uma vez,train003-phase1,17,wp-e473f4345a01102efb9f,o do Brasil de 18,0.0
+phase2,20000,200,123,0.8,O homem,train003-phase1,19,wp-b56665b721d53160fa13,"e do século XIX, o ",0.0
+phase2,20000,200,123,0.8,Na cidade,train003-phase1,13,wp-749844eec34704ece12e,tantemente de,0.0
+phase2,20000,200,123,0.8,A ciência,train003-phase1,13,pg-62525, para a sua s,0.0
+phase2,20000,200,123,0.8,O Brasil,train003-phase1,13,wp-989dfeced51233a98486, espécie de m,0.0
+phase2,20000,200,123,0.8,A história,train003-phase1,18,pg-55797,ão de comprimentos,0.0
+phase2,20000,200,123,0.8,A tecnologia,train003-phase1,21,wp-620578a52b72d53faa70," do século XIX, o mod",0.0
+phase2,20000,200,2026,0.8,A manhã,train003-phase1,17,wp-cfc1194e9a6ca0fa3fc2," de movimentos, e",0.0
+phase2,20000,200,2026,0.8,Era uma vez,train003-phase1,18,wp-de3190e1d2da03cd48df," de resistência.
+
+",0.0
+phase2,20000,200,2026,0.8,O homem,train003-phase1,17,wp-374758c6970eb975377c,dos primeiros con,0.0
+phase2,20000,200,2026,0.8,Na cidade,train003-phase1,14,wp-c78c7ff9e473df0a52f2,s especiais e ,0.0
+phase2,20000,200,2026,0.8,A ciência,train003-phase1,18,wp-de3190e1d2da03cd48df," de resistência.
+
+",0.0
+phase2,20000,200,2026,0.8,O Brasil,train003-phase1,17,wp-de3190e1d2da03cd48df,ção de território,0.0
+phase2,20000,200,2026,0.8,A história,train003-phase1,17,wp-de3190e1d2da03cd48df,ção de território,0.0
+phase2,20000,200,2026,0.8,A tecnologia,train003-phase1,17,wp-838d21c31db69eea475d,am estabelecidas ,0.0
+phase3,20000,200,42,0.8,A manhã,train003-phase1,20,wp-fb59657abfe90cf936d9, entre a população d,0.0
+phase3,20000,200,42,0.8,Era uma vez,train003-phase1,15,wp-bc48fda9b2e2aa820da8,r os conceitos ,0.0
+phase3,20000,200,42,0.8,O homem,train003-phase1,16,pg-62525, a expressão de ,0.0
+phase3,20000,200,42,0.8,Na cidade,train003-phase1,20,wp-6f7265f265efd6ce6761,ino da Independência,0.0
+phase3,20000,200,42,0.8,A ciência,train003-phase1,20,wp-6f7265f265efd6ce6761,ino da Independência,0.0
+phase3,20000,200,42,0.8,O Brasil,train003-phase1,14,wp-64e737ebab25b20dc663,e no estado e ,0.0
+phase3,20000,200,42,0.8,A história,train003-phase1,16,wp-97f63875b11974c242a8,ira de Francisco,0.0
+phase3,20000,200,42,0.8,A tecnologia,train003-phase1,15,wp-ba41c435e5863da02c8b, de água que a ,0.0
+phase3,20000,200,123,0.8,A manhã,train003-phase1,19,wp-de3190e1d2da03cd48df, da resistência ao ,0.0
+phase3,20000,200,123,0.8,Era uma vez,train003-phase1,17,wp-258def756503e9524b73, por determinada ,0.0
+phase3,20000,200,123,0.8,O homem,train003-phase1,15,pg-62525,e geral que os ,0.0
+phase3,20000,200,123,0.8,Na cidade,train003-phase1,15,wp-308f00abb19b7d578d5f, ser importante,0.0
+phase3,20000,200,123,0.8,A ciência,train003-phase1,15,wp-308f00abb19b7d578d5f, ser importante,0.0
+phase3,20000,200,123,0.8,O Brasil,train003-phase1,15,wp-a3c2c464ddd2975cdfd7,o no Brasil com,0.0
+phase3,20000,200,123,0.8,A história,train003-phase1,16,wp-468d47cf06788f8733ae, é um movimento ,0.0
+phase3,20000,200,123,0.8,A tecnologia,train003-phase1,18,wp-37d4b1818dc8e60f4fce, por determinado e,0.0
+phase3,20000,200,2026,0.8,A manhã,train003-phase1,18,wp-9853359610e2fa5fd4c6,s expedições para ,0.0
+phase3,20000,200,2026,0.8,Era uma vez,train003-phase1,17,wp-40240e30e157f4245e17,to de processos d,0.0
+phase3,20000,200,2026,0.8,O homem,train003-phase1,18,wp-81c154a2ee6bd8a3726c, de proprietários ,0.0
+phase3,20000,200,2026,0.8,Na cidade,train003-phase1,14,wp-0b2a90fa8efd3de9d200, objetivos do ,0.0
+phase3,20000,200,2026,0.8,A ciência,train003-phase1,15,wp-2fbf80b0ca04e0291887,e o século XIII,0.0
+phase3,20000,200,2026,0.8,O Brasil,train003-phase1,17,wp-17297ecad656b1c61444,s e conceitos da ,0.0
+phase3,20000,200,2026,0.8,A história,train003-phase1,18,wp-05c944cbd1d0b5baaf54,"s brasileiros.
+
+O ",0.0
+phase3,20000,200,2026,0.8,A tecnologia,train003-phase1,17,wp-eae85dd2d21801ab2b0e, pelos diferentes,0.0

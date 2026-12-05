@@ -1,0 +1,151 @@
+test_fixed_vocabulary_order_and_windows (test_corpus_manifest.ManifestTests) ... ok
+test_holdout_isolated_even_under_alias (test_corpus_manifest.ManifestTests) ... ok
+test_manifest_hash_common_validation_and_nesting (test_corpus_manifest.ManifestTests) ... ok
+test_missing_and_changed_content (test_corpus_manifest.ManifestTests) ... ok
+test_rejects_document_shorter_than_context_plus_target (test_corpus_manifest.ManifestTests) ... ok
+test_resume_rejects_other_phase_or_changed_vocabulary_before_model (test_corpus_manifest.ManifestTests) ... ok
+test_training_entry_uses_the_fixed_model_config (test_corpus_manifest.ManifestTests) ... ok
+test_validation_command_has_no_training_entry_point (test_corpus_manifest.ManifestTests) ... ok
+test_vocabulary_lock_prevents_silent_reordering (test_corpus_manifest.ManifestTests) ... ok
+test_wrong_length (test_corpus_manifest.ManifestTests) ... ok
+test_restores_original_mode_on_exception (test_train.EvaluateTests) ... ok
+test_uses_eval_mode_and_restores_original_mode (test_train.EvaluateTests) ... ok
+test_accepts_legacy_and_explicit_modes (test_train.FingerprintTests) ... ok
+test_rejects_changed_hash_in_same_mode (test_train.FingerprintTests) ... ok
+test_rejects_wrong_or_ambiguous_mode (test_train.FingerprintTests) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.121s
+
+OK
+test_cache_resume_integrity_and_limits (test_preparation.PreparationTests) ... ok
+test_deterministic_cumulative_disjoint_work_groups (test_preparation.PreparationTests) ... ok
+test_exact_near_and_protection (test_preparation.PreparationTests) ... ok
+test_html_keeps_prose (test_preparation.PreparationTests) ... ok
+test_license (test_preparation.PreparationTests) ... ok
+test_nfc_and_paragraphs (test_preparation.PreparationTests) ... ok
+test_robots_disallow_prevents_content_fetch (test_preparation.PreparationTests) ... ok
+test_unknown (test_preparation.PreparationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.030s
+
+OK
+test_best_remains_when_latest_is_replaced (test_phase04.PhaseFourTests) ... ok
+test_evaluation_restores_mode_and_rng_in_success_and_failure (test_phase04.PhaseFourTests) ... ok
+test_historical_resume_two_updates_equal_to_original (test_phase04.PhaseFourTests) ... ok
+test_non_finite_loss_does_not_update_weights (test_phase04.PhaseFourTests) ... ok
+test_overfit_increments_resets_and_stops (test_phase04.PhaseFourTests) ... ok
+test_significant_reference_accumulates_and_times_out (test_phase04.PhaseFourTests) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 10.783s
+
+OK
+test_continuous_and_resume (test_executor.ExecutorTests) ... step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=2064 seconds=0.07
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=2138 seconds=0.23
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=2138 seconds=0.63
+step=3 train64=2.000000 val64=2.000000 best=0
+step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=2261 seconds=0.07
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=2291 seconds=0.18
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=2021 seconds=2.28
+step=3 train64=2.000000 val64=2.000000 best=0
+ok
+test_existing_destination_is_rejected_without_writes (test_executor.ExecutorTests) ... ok
+test_holdout_and_document_windows (test_executor.ExecutorTests) ... ok
+test_initialization_and_fixed_vocabulary (test_executor.ExecutorTests) ... ok
+test_minimum_and_nonfinite_guards (test_executor.ExecutorTests) ... ok
+test_original_updates_and_rng_preserving_evaluation (test_executor.ExecutorTests) ... ok
+test_exact_case_sensitive_and_across_documents (test_memorization.MemorizationTests) ... ok
+test_random_small_examples_and_union_of_coverage (test_memorization.MemorizationTests) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 7.268s
+
+OK
+test_deterministic_resume_after_interruption (test_phase2.Phase2Tests) ... step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=2051 seconds=0.08
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=2216 seconds=0.39
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=2147 seconds=1.18
+step=3 train64=2.000000 val64=2.000000 best=0
+step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+step=1 train4=2.000000 val4=2.000000 minibatch=4.832097053527832 tokens/s=2166 seconds=0.07
+step=1 train64=2.000000 val64=2.000000 best=0
+step=2 train4=2.000000 val4=2.000000 minibatch=4.432827949523926 tokens/s=2309 seconds=0.17
+step=2 train64=2.000000 val64=2.000000 best=0
+step=3 train4=2.000000 val4=2.000000 minibatch=4.331141471862793 tokens/s=2216 seconds=0.93
+step=3 train64=2.000000 val64=2.000000 best=0
+ok
+test_historical_hashes_and_existing_destination (test_phase2.Phase2Tests) ... ok
+test_publication_interruptions_recover_best_without_aliases (test_phase2.Phase2Tests) ... Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00003.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00003.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00003.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00002.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: state-00001.pt: Configuração incompatível com checkpoint.
+Checkpoint ignorado: model-00000.pt: Configuração incompatível com checkpoint.
+ok
+test_real_validation_windows_and_holdout (test_phase2.Phase2Tests) ... ok
+test_shared_evaluation_prompts_and_rng_equal (test_phase2.Phase2Tests) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 10.768s
+
+OK
+test_best_between_snapshots_missing_or_corrupt (test_phase3.RecoveryTests) ... ok
+test_corrupt_most_recent_is_not_rolled_back (test_phase3.RecoveryTests) ... ok
+test_hash_and_alias_publication_interruption (test_phase3.RecoveryTests) ... ok
+test_incompatible_code_and_corpus_rejected (test_phase3.RecoveryTests) ... ok
+test_non_finite_adamw_is_not_persisted (test_phase3.RecoveryTests) ... step=0 train4=2.000000 val4=2.000000 minibatch=None tokens/s=0 seconds=0.00
+step=0 train64=2.000000 val64=2.000000 best=0
+ok
+test_phase2_equivalence_and_deterministic_resume (test_phase3.RecoveryTests) ... step=0 train4=4.571622 val4=4.757463 minibatch=None tokens/s=0 seconds=0.06
+step=0 train64=4.571622 val64=4.757463 best=0
+step=1 train4=4.454278 val4=4.465766 minibatch=4.832097053527832 tokens/s=2563 seconds=0.20
+step=1 train64=4.454278 val64=4.465766 best=1
+step=2 train4=4.231146 val4=4.249249 minibatch=4.432827949523926 tokens/s=2458 seconds=0.38
+step=2 train64=4.231146 val64=4.249249 best=2
+step=3 train4=4.042929 val4=4.015474 minibatch=4.331141471862793 tokens/s=2500 seconds=0.54
+step=3 train64=4.042929 val64=4.015474 best=3
+step=0 train4=4.571622 val4=4.757463 minibatch=None tokens/s=0 seconds=0.09
+step=0 train64=4.571622 val64=4.757463 best=0
+step=1 train4=4.454278 val4=4.465766 minibatch=4.832097053527832 tokens/s=1489 seconds=0.84
+step=1 train64=4.454278 val64=4.465766 best=1
+step=2 train4=4.231146 val4=4.249249 minibatch=4.432827949523926 tokens/s=1604 seconds=1.49
+step=2 train64=4.231146 val64=4.249249 best=2
+step=3 train4=4.042929 val4=4.015474 minibatch=4.331141471862793 tokens/s=1623 seconds=2.14
+step=3 train64=4.042929 val64=4.015474 best=3
+step=0 train4=4.571622 val4=4.757463 minibatch=None tokens/s=0 seconds=0.08
+step=0 train64=4.571622 val64=4.757463 best=0
+step=1 train4=4.454278 val4=4.465766 minibatch=4.832097053527832 tokens/s=1649 seconds=0.39
+step=1 train64=4.454278 val64=4.465766 best=1
+step=2 train4=4.231146 val4=4.249249 minibatch=4.432827949523926 tokens/s=1643 seconds=1.01
+step=2 train64=4.231146 val64=4.249249 best=2
+step=3 train4=4.042929 val4=4.015474 minibatch=4.331141471862793 tokens/s=1775 seconds=1.23
+step=3 train64=4.042929 val64=4.015474 best=3
+ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 15.569s
+
+OK
